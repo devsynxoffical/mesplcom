@@ -1,0 +1,16 @@
+[2025-01-06 11:05:41] ERROR [Modules\Validator\ValidateForm:109] Validator not found [GeminiLabs\SiteReviews\Modules\Validator\FriendlycaptchaValidator]
+[2025-03-27 12:23:17] ERROR [Modules\Validator\ValidateForm:109] Validator not found [GeminiLabs\SiteReviews\Modules\Validator\FriendlycaptchaValidator]
+[2025-04-09 15:25:44] ERROR [Modules\Validator\ValidateForm:109] Validator not found [GeminiLabs\SiteReviews\Modules\Validator\FriendlycaptchaValidator]
+[2025-04-09 15:25:44] WARNING [Commands\CreateReview:103] The form referer ($_SERVER[REQUEST_URI]) was empty.
+[2026-05-28 08:10:00] ERROR [Modules\Validator\ValidateForm:109] Validator not found [GeminiLabs\SiteReviews\Modules\Validator\FriendlycaptchaValidator]
+[2026-05-28 08:10:00] INFO [Modules\Validator\ValidatorAbstract:43] The Honeypot caught a bad submission.
+[2026-06-10 22:32:39] ERROR [Modules\Validator\ValidateForm:109] Validator not found [GeminiLabs\SiteReviews\Modules\Validator\FriendlycaptchaValidator]
+[2026-06-10 22:32:39] INFO [Modules\Validator\ValidatorAbstract:43] The Honeypot caught a bad submission.
+[2026-06-30 19:14:49] ERROR [Modules\Validator\ValidateForm:109] Validator not found [GeminiLabs\SiteReviews\Modules\Validator\FriendlycaptchaValidator]
+[2026-06-30 19:14:49] INFO [Modules\Validator\ValidatorAbstract:43] The Honeypot caught a bad submission.
+[2026-07-28 09:37:00] ERROR [Modules\Validator\ValidateForm:109] Validator not found [GeminiLabs\SiteReviews\Modules\Validator\FriendlycaptchaValidator]
+[2026-07-28 09:37:01] INFO [Modules\Validator\ValidatorAbstract:43] The Honeypot caught a bad submission.
+[2026-08-17 16:33:12] ERROR [Modules\Validator\ValidateForm:109] Validator not found [GeminiLabs\SiteReviews\Modules\Validator\FriendlycaptchaValidator]
+[2026-08-17 16:33:12] INFO [Modules\Validator\ValidatorAbstract:43] The Honeypot caught a bad submission.
+[2026-11-13 09:28:47] ERROR [Modules\Validator\ValidateForm:109] Validator not found [GeminiLabs\SiteReviews\Modules\Validator\FriendlycaptchaValidator]
+[2026-11-13 09:28:47] INFO [Modules\Validator\ValidatorAbstract:43] The Honeypot caught a bad submission.

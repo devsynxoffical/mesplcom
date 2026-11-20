@@ -1,0 +1,124 @@
+[15-Dec-2025 20:11:12 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[30-Dec-2025 03:50:59 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[02-Jan-2026 08:48:14 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[03-Jan-2026 07:24:18 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[01-Feb-2026 15:05:35 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[05-Mar-2026 15:08:10 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[06-Mar-2026 12:33:14 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[10-Mar-2026 23:44:05 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[11-Mar-2026 16:17:37 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[13-Mar-2026 02:24:09 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[13-Mar-2026 04:46:48 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[15-Mar-2026 00:41:40 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[18-Mar-2026 23:56:00 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[19-Mar-2026 00:08:10 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[19-Mar-2026 05:04:17 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[21-Mar-2026 16:02:44 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[28-Mar-2026 15:00:55 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[03-Apr-2026 06:42:09 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[06-Apr-2026 22:20:14 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[07-Apr-2026 03:01:05 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[08-Apr-2026 19:14:04 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[11-Apr-2026 17:02:00 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[15-Apr-2026 07:02:55 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[17-Apr-2026 02:53:02 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[18-Apr-2026 13:26:22 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[20-Apr-2026 18:55:34 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[27-Apr-2026 00:59:34 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[29-Apr-2026 04:27:31 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[29-Apr-2026 23:02:15 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[04-May-2026 00:06:43 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36
+[11-May-2026 17:29:07 UTC] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/PHPMailer/OAuth.php on line 36

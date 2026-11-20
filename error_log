@@ -1,0 +1,916 @@
+[13-Nov-2024 17:07:01 UTC] Cron reschedule event error for hook: backuply_clean_tmp, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"backuply_daily","args":[],"interval":86400}
+[14-Jan-2025 03:03:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[21-Jan-2025 19:44:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[29-Jan-2025 03:45:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[06-Feb-2025 00:57:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[11-Feb-2025 07:19:00 UTC] PHP Warning:  file_put_contents(): Only -1 of 21659 bytes written, possibly out of free disk space in /home2/mesplcom/public_html/wp-content/plugins/wpforms-lite/src/Emails/InfoBlocks.php on line 279
+[13-Feb-2025 01:19:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[18-Feb-2025 14:30:13 UTC] PHP Warning:  file_put_contents(): Only -1 of 21659 bytes written, possibly out of free disk space in /home2/mesplcom/public_html/wp-content/plugins/wpforms-lite/src/Emails/InfoBlocks.php on line 279
+[21-Feb-2025 02:17:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[25-Feb-2025 15:44:35 UTC] PHP Warning:  file_put_contents(): Only -1 of 21659 bytes written, possibly out of free disk space in /home2/mesplcom/public_html/wp-content/plugins/wpforms-lite/src/Emails/InfoBlocks.php on line 279
+[28-Feb-2025 23:38:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_[16-Mar-2025 01:05:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[23-Mar-2025 14:59:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[31-Mar-2025 04:34:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[07-Apr-2025 22:54:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[15-Apr-2025 23:37:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[23-Apr-2025 21:22:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[01-May-2025 09:26:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[08-May-2025 19:20:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[16-May-2025 05:50:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[23-May-2025 22:07:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[31-May-2025 08:21:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[07-Jun-2025 22:01:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[14-Jun-2025 23:49:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[23-Jun-2025 05:04:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[01-Jul-2025 03:37:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[09-Jul-2025 09:18:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[16-Jul-2025 14:47:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[23-Jul-2025 19:54:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[30-Jul-2025 21:40:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[14-Aug-2025 18:33:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[21-Aug-2025 18:51:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[28-Aug-2025 19:04:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[04-Sep-2025 20:35:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[11-Sep-2025 22:47:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[18-Sep-2025 23:06:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[27-Sep-2025 02:42:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[05-Oct-2025 18:10:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[12-Oct-2025 22:24:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[20-Oct-2025 20:12:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[27-Oct-2025 21:10:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[03-Nov-2025 22:17:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[11-Nov-2025 18:42:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[18-Nov-2025 21:12:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[22-Nov-2025 02:28:24 UTC] PHP Warning:  Use of undefined constant ABSPATH - assumed 'ABSPATH' (this will throw an Error in a future version of PHP) in /home2/mesplcom/public_html/wp-settings.php on line 34
+[22-Nov-2025 02:28:24 UTC] PHP Warning:  require(ABSPATHwp-includes/version.php): failed to open stream: No such file or directory in /home2/mesplcom/public_html/wp-settings.php on line 34
+[22-Nov-2025 02:28:24 UTC] PHP Fatal error:  require(): Failed opening required 'ABSPATHwp-includes/version.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home2/mesplcom/public_html/wp-settings.php on line 34
+[25-Nov-2025 21:41:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(324): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(565): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[03-Dec-2025 18:33:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[10-Dec-2025 18:56:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[15-Dec-2025 09:29:26 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[15-Dec-2025 09:29:26 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1765790966.1974649429321289062500', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[15-Dec-2025 20:19:32 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[15-Dec-2025 20:19:32 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1765829972.4269840717315673828125', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[18-Dec-2025 19:56:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[22-Dec-2025 03:26:13 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[22-Dec-2025 03:26:13 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1766373973.7690169811248779296875', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[26-Dec-2025 00:58:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[31-Dec-2025 20:07:35 UTC] PHP Warning:  Use of undefined constant ABSPATH - assumed 'ABSPATH' (this will throw an Error in a future version of PHP) in /home2/mesplcom/public_html/wp-settings.php on line 34
+[31-Dec-2025 20:07:35 UTC] PHP Warning:  require(ABSPATHwp-includes/version.php): failed to open stream: No such file or directory in /home2/mesplcom/public_html/wp-settings.php on line 34
+[31-Dec-2025 20:07:35 UTC] PHP Fatal error:  require(): Failed opening required 'ABSPATHwp-includes/version.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home2/mesplcom/public_html/wp-settings.php on line 34
+[02-Jan-2026 19:25:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[09-Jan-2026 22:32:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[17-Jan-2026 20:14:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[26-Jan-2026 03:46:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[02-Feb-2026 19:17:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[10-Feb-2026 19:04:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[18-Feb-2026 18:15:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[22-Feb-2026 15:03:08 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[22-Feb-2026 15:03:08 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1771772588.6949200630187988281250', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[25-Feb-2026 19:16:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[27-Feb-2026 15:00:00 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[27-Feb-2026 15:00:00 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1772204400.0209679603576660156250', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[05-Mar-2026 11:02:05 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[05-Mar-2026 11:02:05 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1772708525.4111280441284179687500', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[05-Mar-2026 20:11:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[06-Mar-2026 17:02:59 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[06-Mar-2026 17:02:59 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1772816579.0192708969116210937500', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[13-Mar-2026 19:30:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[20-Mar-2026 04:59:07 UTC] PHP Warning:  Use of undefined constant ABSPATH - assumed 'ABSPATH' (this will throw an Error in a future version of PHP) in /home2/mesplcom/public_html/wp-settings.php on line 34
+[20-Mar-2026 04:59:07 UTC] PHP Warning:  require(ABSPATHwp-includes/version.php): failed to open stream: No such file or directory in /home2/mesplcom/public_html/wp-settings.php on line 34
+[20-Mar-2026 04:59:07 UTC] PHP Fatal error:  require(): Failed opening required 'ABSPATHwp-includes/version.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home2/mesplcom/public_html/wp-settings.php on line 34
+[21-Mar-2026 14:48:57 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[21-Mar-2026 14:48:57 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1774104537.0171470642089843750000', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[21-Mar-2026 18:21:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[29-Mar-2026 18:16:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[01-Apr-2026 08:37:06 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[01-Apr-2026 08:37:06 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1775032626.5300359725952148437500', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[06-Apr-2026 18:16:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[14-Apr-2026 18:14:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[16-Apr-2026 08:56:12 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[16-Apr-2026 08:56:12 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1776329772.3011910915374755859375', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[18-Apr-2026 17:54:56 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[18-Apr-2026 17:54:56 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1776534896.4033310413360595703125', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[21-Apr-2026 18:42:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[23-Apr-2026 04:30:11 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[23-Apr-2026 04:30:11 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1776918611.9075610637664794921875', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[27-Apr-2026 14:31:55 UTC] PHP Warning:  Use of undefined constant ABSPATH - assumed 'ABSPATH' (this will throw an Error in a future version of PHP) in /home2/mesplcom/public_html/wp-settings.php on line 34
+[27-Apr-2026 14:31:55 UTC] PHP Warning:  require(ABSPATHwp-includes/version.php): failed to open stream: No such file or directory in /home2/mesplcom/public_html/wp-settings.php on line 34
+[27-Apr-2026 14:31:55 UTC] PHP Fatal error:  require(): Failed opening required 'ABSPATHwp-includes/version.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home2/mesplcom/public_html/wp-settings.php on line 34
+[29-Apr-2026 18:25:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[30-Apr-2026 03:54:37 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[30-Apr-2026 03:54:37 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1777521277.2149419784545898437500', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[07-May-2026 18:28:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[11-May-2026 19:12:43 UTC] PHP Warning:  mail() has been disabled for security reasons in /home2/mesplcom/public_html/test123Cp.php on line 1
+[12-May-2026 12:37:17 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[12-May-2026 12:37:17 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1778589437.5361559391021728515625', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[14-May-2026 19:54:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[22-May-2026 18:52:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[29-May-2026 19:52:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[05-Jun-2026 06:54:43 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[05-Jun-2026 06:54:43 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1780642483.4823830127716064453125', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[06-Jun-2026 20:57:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[15-Jun-2026 00:49:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[22-Jun-2026 20:50:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[30-Jun-2026 19:14:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[08-Jul-2026 18:46:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[15-Jul-2026 18:50:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[23-Jul-2026 18:20:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[30-Jul-2026 19:46:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[07-Aug-2026 19:19:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[15-Aug-2026 00:31:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(341): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[22-Aug-2026 18:20:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(206): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(377): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(571): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[29-Aug-2026 18:31:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(206): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(377): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(571): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[05-Sep-2026 20:41:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(206): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(377): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(571): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[06-Sep-2026 06:25:50 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[06-Sep-2026 06:25:50 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1788675950.1563808917999267578125', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[13-Sep-2026 18:45:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(206): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(377): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(571): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[21-Sep-2026 18:41:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(206): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(377): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(571): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[23-Sep-2026 08:59:17 UTC] Cron reschedule event error for hook: action_scheduler_run_queue, Error code: could_not_set, Error message: The cron event list could not be saved., Data: {"schedule":"every_minute","args":["WP Cron"],"interval":60}
+[28-Sep-2026 21:12:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(206): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(377): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(571): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[06-Oct-2026 20:38:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(206): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(377): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(571): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[11-Oct-2026 08:56:22 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[11-Oct-2026 08:56:22 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1791708982.2123589515686035156250', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[11-Oct-2026 08:56:23 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_name, option_value FROM wpwl_options WHERE option_name IN ('_transient_doing_cron','_transient_timeout_doing_cron') made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, get_transient, wp_prime_option_caches
+[11-Oct-2026 08:56:23 UTC] WordPress database error Commands out of sync; you can't run this command now for query INSERT INTO `wpwl_options` (`option_name`, `option_value`, `autoload`) VALUES ('_transient_doing_cron', '1791708983.0084290504455566406250', 'on') ON DUPLICATE KEY UPDATE `option_name` = VALUES(`option_name`), `option_value` = VALUES(`option_value`), `autoload` = VALUES(`autoload`) made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, _wp_cron, spawn_cron, set_transient, add_option
+[14-Oct-2026 18:39:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(206): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(377): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(571): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[21-Oct-2026 18:45:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(206): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(377): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(571): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[29-Oct-2026 18:39:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(206): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(377): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(571): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[05-Nov-2026 19:00:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(206): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(377): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(571): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157
+[13-Nov-2026 19:11:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ElementorPro\License\Admin::get_installed_time() in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php:157
+Stack trace:
+#0 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): ElementorPro\Modules\Usage\Module->add_tracking_data(Array)
+#1 /home2/mesplcom/public_html/wp-includes/plugin.php(206): WP_Hook->apply_filters(Array, Array)
+#2 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(578): apply_filters('elementor/track...', Array)
+#3 /home2/mesplcom/public_html/wp-content/plugins/elementor/includes/tracker.php(141): Elementor\Tracker::get_tracking_data(false)
+#4 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(353): Elementor\Tracker::send_tracking_data()
+#5 /home2/mesplcom/public_html/wp-includes/class-wp-hook.php(377): WP_Hook->apply_filters('', Array)
+#6 /home2/mesplcom/public_html/wp-includes/plugin.php(571): WP_Hook->do_action(Array)
+#7 /home2/mesplcom/public_html/wp-cron.php(191): d in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/usage/module.php on line 157

@@ -1,0 +1,4295 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:167
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:174
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:181
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:188
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:193
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:136
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:142
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:148
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:154
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:160
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:300
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:301
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:756
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2020-03-31 21:30+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: 404.php:9
+msgid "404 Error Page"
+msgstr ""
+
+#: 404.php:17
+msgid "4"
+msgstr ""
+
+#: 404.php:17
+msgid "0"
+msgstr ""
+
+#: 404.php:18
+msgid "Error!"
+msgstr ""
+
+#: 404.php:18
+msgid "Page Not Found"
+msgstr ""
+
+#: 404.php:19
+msgid ""
+"It seems we cant find what you are looking for. Perhaps searching can help "
+"or go "
+msgstr ""
+
+#: 404.php:19
+msgid "Back To Hompage"
+msgstr ""
+
+#: archive.php:70 index.php:63 search.php:54
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:285
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:233
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:233
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:340
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_grid.php:230
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_list.php:227
+msgid "View Details"
+msgstr ""
+
+#: comments.php:15
+#, php-format
+msgctxt "comments title"
+msgid "One Comment to &#39;%s&#39;"
+msgstr ""
+
+#: comments.php:20
+#, php-format
+msgctxt "comments title"
+msgid "%1$s Thoughts to %2$s"
+msgid_plural "%1$s Thoughts to %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:40
+msgid "Older Comments"
+msgstr ""
+
+#: comments.php:41
+msgid "Newer Comments"
+msgstr ""
+
+#: comments.php:49
+msgid "Comments are closed."
+msgstr ""
+
+#: index.php:11
+msgid "Blog"
+msgstr ""
+
+#: search.php:13
+msgid "Search Results For : "
+msgstr ""
+
+#: search.php:82
+msgid "Search Result for:"
+msgstr ""
+
+#: search.php:83
+msgid "Sorry, Nothing Found!"
+msgstr ""
+
+#: search.php:84
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: searchform.php:2
+msgid "Enter Your Keywords..."
+msgstr ""
+
+#: single-campaign.php:68
+msgid "Donate Now"
+msgstr ""
+
+#: single-campaign.php:125
+msgid "Our Donors:"
+msgstr ""
+
+#: single-campaign.php:136 single.php:99
+msgid "Share This: "
+msgstr ""
+
+#: single-campaign.php:146 single.php:104 includes/core-functions.php:519
+msgid "Tags: "
+msgstr ""
+
+#: single-services.php:57 single-team.php:48 single.php:83
+#: framework/extensions/super-object.php:17
+msgid "Pages:"
+msgstr ""
+
+#: framework/extensions/super-object.php:36
+msgid "Edit"
+msgstr ""
+
+#: framework/extensions/super-object.php:266
+msgid "Select Sidebar Position"
+msgstr ""
+
+#: framework/extensions/super-object.php:300
+#: ReduxFramework/theme-options.php:591
+msgid "Left Sidebar"
+msgstr ""
+
+#: framework/extensions/super-object.php:325
+#: framework/extensions/super-object.php:358
+msgid ""
+"Select Sidebar if Created In Theme Options > Sidebars to apply this post."
+msgstr ""
+
+#: framework/extensions/super-object.php:331
+#: ReduxFramework/theme-options.php:599
+msgid "Right Sidebar"
+msgstr ""
+
+#: framework/extensions/super-object.php:461
+msgid "0 View"
+msgstr ""
+
+#: framework/extensions/super-object.php:463
+msgid " Views"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/BFI_Thumb.php:145
+msgid ""
+"The server does not have ImageMagick or GD installed and/or enabled! Any of "
+"these libraries are required for WordPress to be able to resize images. "
+"Please contact your server administrator to enable this before continuing."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/BFI_Thumb.php:273
+msgid "Image rotate failed."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/BFI_Thumb.php:296
+msgid "Image opacity change failed."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/BFI_Thumb.php:383
+msgid "Image color change failed."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/BFI_Thumb.php:400
+msgid "Image grayscale failed."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/BFI_Thumb.php:417
+msgid "Image negate failed."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/about_us.php:59
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/about_us_2.php:71
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:96
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/events_grid.php:87
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:98
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/gallery_layouts.php:59
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:78
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:60
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:87
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:87
+msgid "Heading Seperator"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/about_us.php:80
+msgid "Video Embed URL"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/about_us.php:82
+msgid "https://www.youtube.com/embed/mPGLq4d-0gs"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/about_us.php:95
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/about_us_2.php:92
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:198
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/namaz_timings.php:59
+msgid "Choose Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/about_us.php:115
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/about_us_2.php:112
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:150
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:159
+msgid "Button URL"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/about_us.php:117
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/about_us_2.php:114
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:152
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:161
+msgid "#"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/about_us.php:173
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/about_us_2.php:167
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:187
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:187
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:213
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:334
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/gallery_layouts.php:116
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/gallery_layouts.php:148
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/gallery_layouts.php:180
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:192
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:177
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:191
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:229
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:239
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:367
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:202
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:220
+msgid "heading-image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/about_us_2.php:41
+msgid "Choose Texture Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/about_us_2.php:151
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:222
+msgid "vector-bg"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:119
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:88
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:88
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:107
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:118
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:89
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:88
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:99
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:98
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:96
+msgid "Select Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:129
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:127
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:127
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:146
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:127
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:137
+msgid "Posts Count"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:150
+msgid "Select Event Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:160
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:98
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:98
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:117
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:128
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:99
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:98
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:109
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:108
+msgid "Sort Posts By"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:164
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:102
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:102
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:121
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:132
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:103
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:102
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:113
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:112
+msgid "Date"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:165
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:103
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:103
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:122
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:133
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:104
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:103
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:114
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:113
+msgid "Title"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:166
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:104
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:104
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:123
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:134
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:105
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:104
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:115
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:114
+msgid "Name"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:167
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:105
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:105
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:124
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:135
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:106
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:105
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:116
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:115
+msgid "Random"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:168
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:106
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:106
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:125
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:136
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:107
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:106
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:117
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:116
+msgid "ID"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:176
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:114
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:114
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:133
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:144
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:115
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:114
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:125
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:124
+msgid "Order By"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:180
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:118
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:118
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:137
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:148
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:119
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:118
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:129
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:128
+msgid "DESCEDNING"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:181
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:119
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:119
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:138
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:149
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:120
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:119
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:130
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:129
+msgid "ASCENDING"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:189
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/events_grid.php:108
+msgid "Event Count"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_events.php:201
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/events_grid.php:120
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:69
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:71
+msgid "Choose Background Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:148
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:148
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:168
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/events_grid.php:140
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:139
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:151
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:174
+msgid "Pagination"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:152
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:152
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:172
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/events_grid.php:144
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:143
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:155
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:178
+msgid "No"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:153
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:153
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:173
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/events_grid.php:145
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/products_grid.php:144
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:156
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:179
+msgid "Yes"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_grid.php:225
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:156
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_grid.php:222
+msgid "Blog Thumbnail"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:225
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:251
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:908
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:200
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_list.php:219
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/events_grid.php:328
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:283
+msgid "Featured Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/blog_list.php:230
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_list.php:224
+msgid "By, "
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:281
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:307
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:434
+msgid "Raised: "
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:282
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:308
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:435
+msgid "Goal: "
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/campaigns_grid.php:319
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:389
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:344
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:471
+msgid "Please Make Sure That You Have Installed Chariable Plugin"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/events_grid.php:98
+msgid "Event Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:109
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/gallery_layouts.php:70
+msgid "Add Images"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:367
+msgid "Raised:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/fund_raiser.php:368
+msgid "Goal:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/gallery_layouts.php:80
+msgid "Select Layout"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/gallery_layouts.php:84
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/gallery_layouts.php:28
+msgid "2 Column"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/gallery_layouts.php:85
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/gallery_layouts.php:29
+#: ReduxFramework/theme-options.php:540
+msgid "3 Column"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/gallery_layouts.php:86
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/gallery_layouts.php:30
+#: ReduxFramework/theme-options.php:541
+msgid "4 Column"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/gallery_layouts.php:128
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/gallery_layouts.php:160
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/gallery_layouts.php:192
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/gallery_layouts.php:83
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/gallery_layouts.php:116
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/gallery_layouts.php:149
+msgid "Gallery Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:105
+msgid "Field Title"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:107
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:138
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:170
+msgid "Phone"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:114
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:123
+msgid "Field Info"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:116
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:171
+msgid "001 2565 2565 25"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:125
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:172
+msgid "001 2565 2565 26"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:133
+msgid "Default Icons"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:137
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:163
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:386
+msgid "Email"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:139
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:177
+msgid "Address"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:140
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:184
+msgid "Fax"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:147
+msgid "FontAwesome Icon Class"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:149
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:119
+msgid "fa fa-camera"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:157
+msgid "Contact List"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:164
+msgid "help@taqwa.com"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:165
+msgid "support@taqwa.com"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:166
+msgid "fas fa-envelope"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:173
+msgid "fas fa-phone"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:178
+msgid "19-J David Road H Block,"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:179
+msgid "Orlando, USA"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:180
+msgid "fas fa-map-marker-alt"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:185
+msgid "0044 55 25 26 23"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:186
+msgid "0044 55 25 26 25"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:187
+msgid "fas fa-fax"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/info_contact.php:336
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:359
+#: ReduxFramework/theme-options.php:439
+msgid "Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:128
+msgid "Sermons Count"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/islamic_teachings.php:222
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:38
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:46
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:228
+msgid "Islamic Teachings"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:34
+msgid "Content"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:83
+msgid "Pillar Title"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:85
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:107
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:139
+msgid "Salah"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:92
+msgid "Pillar Caption"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:94
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:140
+msgid "(Prayer)"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:102
+msgid "Pillar Icon"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:106
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:133
+msgid "Shahadah"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:108
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:145
+msgid "Sawm"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:109
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:151
+msgid "Zakat"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:110
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:157
+msgid "Hajj"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:117
+msgid "Other Icon (Class Only)"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:128
+msgid "Repeater List"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:134
+msgid "(Faith)"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:135
+msgid "flaticon-clicker"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:141
+msgid "flaticon-muslim-man-praying"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:146
+msgid "(Fasting)"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:147
+msgid "flaticon-islamic-ramadan"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:152
+msgid "(Almsgiving)"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:153
+msgid "flaticon-money"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:158
+msgid "(Pilgrimage)"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/pillars.php:159
+msgid "flaticon-kaaba-building"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/scholars.php:138
+msgid "Team Count"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/services.php:187
+msgid "Texture Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/elementor-widgets/widgets_classes/helper/helper.php:82
+msgid "Nauthemes Widgets"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/example-functions.php:90
+msgid "Best if used on new WordPress install."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/example-functions.php:91
+msgid "Images are for demo purpose only."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/extension_wbc_importer.php:204
+msgid "Demo Already Imported"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/extension_wbc_importer.php:231
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/extension_wbc_importer.php:233
+msgid "Demo Importer"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/extension_wbc_importer.php:238
+msgid "Works best to import on a new install of WordPress"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/parsers.php:42
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/parsers.php:63
+msgid "There was an error when reading this WXR file"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/parsers.php:43
+msgid ""
+"Details are shown above. The importer will now try again with a different "
+"parser..."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/parsers.php:67
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/parsers.php:72
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/parsers.php:262
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/parsers.php:451
+msgid ""
+"This does not appear to be a WXR file, missing/invalid WXR version number"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/radium-importer.php:256
+msgid "Theme options Import file could not be found. Please try again."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/radium-importer.php:331
+msgid "Widget Import file could not be found. Please try again."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/radium-importer.php:405
+msgid "Sidebar does not exist in theme (using Inactive)"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/radium-importer.php:427
+msgid "Site does not support widget"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/radium-importer.php:450
+msgid "Widget already exists"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/radium-importer.php:499
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:116
+msgid "Imported"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/radium-importer.php:502
+msgid "Imported to Inactive"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/radium-importer.php:509
+msgid "No Title"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:134
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:143
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:194
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:198
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:207
+msgid "Sorry, there has been an error."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:135
+msgid "The file does not exist, please try again."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:178
+msgid "All done."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:178
+msgid "Have fun!"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:179
+msgid "Remember to update the passwords and roles of imported users."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:199
+#, php-format
+msgid ""
+"The export file could not be found at <code>%s</code>. It is likely that "
+"this was caused by a permissions problem."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:215
+#, php-format
+msgid ""
+"This WXR file (version %s) may not be supported by this version of the "
+"importer. Please consider updating."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:240
+#, php-format
+msgid ""
+"Failed to import author %s. Their posts will be attributed to the current "
+"user."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:266
+msgid "Assign Authors"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:267
+msgid ""
+"To make it easier for you to edit and save the imported content, you may "
+"want to reassign the author of the imported item to an existing user of this "
+"site. For example, you may want to import all the entries as <code>admin</"
+"code>s entries."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:269
+#, php-format
+msgid ""
+"If a new user is created by WordPress, a new password will be randomly "
+"generated and the new user&#8217;s role will be set as %s. Manually changing "
+"the new user&#8217;s details will be necessary."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:279
+msgid "Import Attachments"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:282
+msgid "Download and import file attachments"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:286
+msgid "Submit"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:299
+msgid "Import author:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:310
+msgid "or create new user with login name:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:313
+msgid "as a new user:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:321
+msgid "assign posts to an existing user:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:323
+msgid "or assign posts to an existing user:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:324
+msgid "- Select -"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:374
+#, php-format
+msgid ""
+"Failed to create new user for %s. Their posts will be attributed to the "
+"current user."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:423
+#, php-format
+msgid "Failed to import category %s"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:461
+#, php-format
+msgid "Failed to import post tag %s"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:505
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:631
+#, php-format
+msgid "Failed to import %s %s"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:527
+#, php-format
+msgid "Failed to import &#8220;%s&#8221;: Invalid post type %s"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:548
+#, php-format
+msgid "%s &#8220;%s&#8221; already exists."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:603
+#, php-format
+msgid "Failed to import %s &#8220;%s&#8221;"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:749
+msgid "Menu item skipped due to missing menu slug"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:756
+#, php-format
+msgid "Menu item skipped due to invalid menu slug: %s"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:819
+msgid "Fetching attachments is not enabled"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:832
+msgid "Invalid file type"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:876
+msgid "Remote server did not respond"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:882
+#, php-format
+msgid "Remote server returned error response %1$d %2$s"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:889
+msgid "Remote file is incorrect size"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:894
+msgid "Zero size file downloaded"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:900
+#, php-format
+msgid "Remote file is too large, limit is %s"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:998
+msgid "Import WordPress"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:1005
+#, php-format
+msgid ""
+"A new version of this importer is available. Please update to version %s to "
+"ensure compatibility with newer export files."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:1020
+msgid ""
+"Howdy! Upload your WordPress eXtended RSS (WXR) file and we&#8217;ll import "
+"the posts, pages, comments, custom fields, categories, and tags into this "
+"site."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/inc/importer/wordpress-importer.php:1021
+msgid "Choose a WXR (.xml) file to upload, then click Upload file and import."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:93
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:114
+msgid "Import Demo"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:97
+msgid "Demo Imported"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:114
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:117
+msgid "Please Wait..."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:118
+msgid "Re-Import"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:127
+msgid "No Demo Data Provided"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/magic-meta-box/magic-metabox.php:70
+msgid "Upload an Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/magic-meta-box/magic-metabox.php:71
+msgid "Use this image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/magic-meta-box/magic-metabox.php:78
+msgid "Upload an file"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/magic-meta-box/magic-metabox.php:79
+msgid "Use this file"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/magic-meta-box/includes/repeater-fields.php:42
+msgid "Add New"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/magic-meta-box/includes/fields/file.php:31
+#: framework/extensions/plugins/ingeniofy/magic-meta-box/includes/repeated-fields/file.php:36
+msgid "Upload File or Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/magic-meta-box/includes/fields/image.php:11
+#: framework/extensions/plugins/ingeniofy/magic-meta-box/includes/repeated-fields/image.php:21
+msgid "Upload Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:12
+msgid "Page Options"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:82
+msgid "Display Secondary Header"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:88
+msgid "Turn this to OFF, if slider added or on homepage."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:97
+msgid "Select Header Style"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:102
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:121
+msgid "Style 1"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:103
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:122
+msgid "Style 2"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:104
+msgid "Style 3"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:107
+msgid "Please select website default header style from dropdown."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:116
+msgid "Select Footer Style"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:125
+msgid "Please select website default footer style from dropdown."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:133
+msgid "Boxed Layout"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:139
+msgid "Swtich This Page To Boxed Layout."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:148
+msgid "Boxed Layout Background Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/page-options/page-meta.php:151
+msgid ""
+"If Boxed Layout is enabled, please paste url of image to be displayed as "
+"background."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:57
+msgctxt "Campaigns General Name"
+msgid "Campaigns"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:58
+msgctxt "Event Singular Name"
+msgid "Campaign"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:59
+msgctxt "Add New Campaign"
+msgid "Add New"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:60
+msgid "Add New Campaign"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:61
+msgid "Edit Campaign"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:62
+msgid "New Campaign"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:63
+msgid "View Campaign"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:64
+msgid "Search Campaign"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:65
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:155
+msgid "Nothing found"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:66
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:156
+msgid "Nothing found in Trash"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:104
+msgid "Our Campaign Options"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:157
+msgid "Organizer Name"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:160
+msgid "Add Organizer Name Here i.e Stiven Dowson"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:166
+msgid "Organizer Email"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:169
+msgid "Add Organizer Email Here: info@example.com"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:175
+msgid "Organizer Phone"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:178
+msgid "Add Organizer Phone Here i.e +114 254 9987"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:184
+msgid "Campaign Location"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-campaigns/theme-campaigns.php:187
+msgid "Add Campaign Location Here i.e South Iraq"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:37
+msgid "Event Options"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:108
+msgid "Select Speakers Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:113
+msgid "--Select--"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:121
+msgid "Select Team Category Here."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:129
+msgid "Guest Names Here"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:132
+msgid "Please Guest Names Here i.e Mark Parker, Johna Hill, Jonson Daning"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:146
+msgid "Add Event Option Value"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:148
+msgid "Option Value"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:149
+msgid "Add Event Options Value."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:155
+msgid "Add More Options"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:167
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:170
+msgid "Field Value"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:168
+msgid "Field Name"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:171
+msgid "You Added Trip Option."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-event/theme-event.php:205
+msgid "You Entered Values."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-options/post-meta.php:38
+msgid "Post Options"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-options/post-meta.php:92
+msgid "Add Video URL"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-options/post-meta.php:95
+msgid ""
+"To Display This Video Please Select Video Format From Post Formats i.e "
+"https://player.vimeo.com/video/19213101 or https://www.youtube.com/embed/"
+"iKzRIweSBLA"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-options/post-meta.php:103
+msgid "Add Audio MP3 URL"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-options/post-meta.php:106
+msgid ""
+"Upload To Media Library and Add URL, Please Select Audio Format From Post "
+"Formats."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-options/post-meta.php:116
+msgid "Display Social Icons"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-options/post-meta.php:122
+msgid "Turn Social Icon On/Off."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-options/post-meta.php:130
+msgid "Add Seperate Post Link"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-options/post-meta.php:133
+msgid "Please Select Link Format From Post Formats To Display This Link."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:9
+msgctxt "Post Type General Name"
+msgid "Services"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:10
+msgctxt "Post Type Singular Name"
+msgid "Service"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:11
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:12
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:38
+msgid "Services"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:13
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:13
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:13
+msgid "Item Archives"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:14
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:14
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:14
+msgid "Item Attributes"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:15
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:15
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:15
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:15
+msgid "Parent Item:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:16
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:16
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:16
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:16
+msgid "All Items"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:17
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:18
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:19
+msgid "Add New Service"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:20
+msgid "Edit Service"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:21
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:21
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:21
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:21
+msgid "Update Item"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:22
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:22
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:22
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:22
+msgid "View Item"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:23
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:23
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:23
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:23
+msgid "View Items"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:24
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:24
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:24
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:24
+msgid "Search Item"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:25
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:25
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:25
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:25
+msgid "Not found"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:26
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:26
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:26
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:26
+msgid "Not found in Trash"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:27
+msgid "Service Featured Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:28
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:28
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:28
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:28
+msgid "Set featured image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:29
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:29
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:29
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:29
+msgid "Remove featured image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:30
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:30
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:30
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:30
+msgid "Use as featured image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:31
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:31
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:31
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:31
+msgid "Insert into item"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:32
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:32
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:32
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:32
+msgid "Uploaded to this item"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:33
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:33
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:33
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:33
+msgid "Items list"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:34
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:34
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:34
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:34
+msgid "Items list navigation"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:35
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:35
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:35
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:35
+msgid "Filter items list"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:39
+msgid "Services Posts Generated By Ingeniofy Plugin"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:60
+msgctxt "taxonomy general name"
+msgid "Service Categories"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:61
+msgctxt "taxonomy singular name"
+msgid "Service Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:62
+msgid "Search Service Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:63
+msgid "All Service Categories"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:64
+msgid "Parent Service Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:65
+msgid "Parent Service Category:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:66
+msgid "Edit Service Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:67
+msgid "Update Service Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:68
+msgid "Add New Service Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:69
+msgid "New Service Category Name"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:70
+msgid "Service Categories"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:147
+msgctxt "Services General Name"
+msgid "Services"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:148
+msgctxt "Event Singular Name"
+msgid "Services"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:149
+msgctxt "Add New Services Name"
+msgid "Add New"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:150
+msgid "Add New Services"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:151
+msgid "Edit Services"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:152
+msgid "New Services"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:153
+msgid "View Services"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:154
+msgid "Search Services"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:189
+msgid "Services Option"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:234
+msgid "Icon URL"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:237
+msgid "Add Icon Url here."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:243
+msgid "Add Icon Class Here"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-services/theme-services.php:246
+msgid "Add Icon Class Here FontAwesome or Flaticon e.g flaticon-open-book"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:9
+msgctxt "Post Type General Name"
+msgid "Teachings"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:10
+msgctxt "Post Type Singular Name"
+msgid "Teachings"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:11
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:12
+msgid "Teachings"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:13
+msgid "Teachings Archives"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:14
+msgid "Teachings Attributes"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:17
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:18
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:19
+msgid "Add New Teachings"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:20
+msgid "Edit Teachings"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:27
+msgid "Teachings Featured Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:39
+msgid "Teachings Posts Generated By Ingeniofy Plugin"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:60
+msgctxt "taxonomy general name"
+msgid "Teachings Categories"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:61
+msgctxt "taxonomy singular name"
+msgid "Teachings Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:62
+msgid "Search Teachings Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:63
+msgid "All Teachings Categories"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:64
+msgid "Parent Teachings Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:65
+msgid "Parent Teachings Category:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:66
+msgid "Edit Teachings Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:67
+msgid "Update Teachings Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:68
+msgid "Add New Teachings Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:69
+msgid "New Teachings Category Name"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:70
+msgid "Teachings Categories"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:243
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:310
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/follow_us_widget.php:116
+#: includes/core-functions.php:382 includes/footers/footers.php:190
+#: includes/headers/headers.php:340 includes/headers/headers.php:495
+msgid "Twitter"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:246
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:313
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/follow_us_widget.php:112
+#: includes/core-functions.php:388 includes/footers/footers.php:198
+#: includes/headers/headers.php:343 includes/headers/headers.php:500
+msgid "Facebook"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:249
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:316
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/follow_us_widget.php:118
+#: includes/headers/headers.php:349
+msgid "LinkedIn"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:252
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:319
+#: includes/core-functions.php:379 includes/footers/footers.php:186
+#: includes/headers/headers.php:346 includes/headers/headers.php:505
+msgid "Google Plus"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-teachings/theme-teachings.php:255
+#: includes/headers/headers.php:355
+msgid "Youtube"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:9
+msgctxt "Post Type General Name"
+msgid "Team"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:10
+msgctxt "Post Type Singular Name"
+msgid "Team"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:11
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:12
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:38
+msgid "Team"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:17
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:18
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:19
+msgid "Add New Team"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:20
+msgid "Edit Team"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:27
+msgid "Team Featured Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:39
+msgid "Team Posts Generated By Ingeniofy Plugin"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:60
+msgctxt "taxonomy general name"
+msgid "Team Categories"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:61
+msgctxt "taxonomy singular name"
+msgid "Team Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:62
+msgid "Search Team Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:63
+msgid "All Team Categories"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:64
+msgid "Parent Team Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:65
+msgid "Parent Team Category:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:66
+msgid "Edit Team Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:67
+msgid "Update Team Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:68
+msgid "Add New Team Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:69
+msgid "New Team Category Name"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-team/theme-team.php:70
+msgid "Team Categories"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:9
+msgctxt "Post Type General Name"
+msgid "Testimonial"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:10
+msgctxt "Post Type Singular Name"
+msgid "Testimonial"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:11
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:12
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:38
+msgid "Testimonial"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:17
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:18
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:19
+msgid "Add New Testimonial"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:20
+msgid "Edit Testimonial"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:27
+msgid "Testimonial Featured Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:39
+msgid "Testimonial Posts Generated By Ingeniofy Plugin"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:60
+msgctxt "taxonomy general name"
+msgid "Testimonial Categories"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:61
+msgctxt "taxonomy singular name"
+msgid "Testimonial Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:62
+msgid "Search Testimonial Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:63
+msgid "All Testimonial Categories"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:64
+msgid "Parent Testimonial Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:65
+msgid "Parent Testimonial Category:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:66
+msgid "Edit Testimonial Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:67
+msgid "Update Testimonial Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:68
+msgid "Add New Testimonial Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:69
+msgid "New Testimonial Category Name"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/post-type-options/post-testimonials/theme-testimonials.php:70
+msgid "Testimonial Categories"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:23
+msgid "Icon Class (Optional)"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:24
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:36
+msgid "e.g flaticon-gun-2"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:36
+msgid "Category Icon Class"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:59
+msgid "TERM META TEXT"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:135
+msgid "Related Articles:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:162
+msgid "Posted By"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:166
+msgid " Comments"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:209
+msgid "Speakers"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:274
+msgid "Have An Account?"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:287
+msgid ""
+"Login failed: You have entered an incorrect Username or password, please try "
+"again."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:302
+msgid "Keep Me Logged In"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:303
+msgid "Login Your Account"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:324
+msgid "Password Lost and Found"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:324
+msgid "Forgot password?"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:333
+msgid "Do Not have an Account? "
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:333
+msgid "SIGNUP NOW"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:362
+msgid "Dont Have An Account?"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:378
+msgid "First Name"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:382
+msgid "Last Name"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:390
+msgid "User Name"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:394
+msgid "Password"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:398
+msgid "Confirm Password"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:402
+msgid "Contact"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:406
+msgid "Signup Now"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:411
+msgid "I have Read Terms &amp; Conditions"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:419
+msgid "Already have an Account? "
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:419
+msgid "LOGIN NOW"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:429
+msgid "You are already Logged In User! Do You want to "
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:573
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:935
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/events_grid.php:355
+msgid "Event Details"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:581
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:944
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/events_grid.php:364
+msgid "No Future Published Event Found"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor/theme-dependent.php:634
+#: ReduxFramework/theme-options.php:313
+msgid "Location"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:18
+msgid "About Us"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:20
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:82
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_grid.php:49
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_list.php:49
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/border_style.php:20
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/call_to_action.php:20
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:50
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/events_grid.php:49
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/fund_raiser.php:20
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/gallery_layouts.php:20
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:21
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:48
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/namaz_timings.php:20
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:20
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/products_grid.php:47
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:49
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:48
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:52
+msgid "Nauthemes"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:27
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:57
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/gallery_layouts.php:26
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:26
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:55
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:59
+msgid "Element Style"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:30
+msgid "Without Video"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:31
+msgid "With Video"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:32
+msgid "With Video 2"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:34
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:62
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/gallery_layouts.php:32
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:31
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:60
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:64
+msgid "Select Element Style"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:41
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:100
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:70
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/namaz_timings.php:28
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:39
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/products_grid.php:54
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:67
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:71
+msgid "Element Caption"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:44
+msgid "Enter Element Caption Here i.e Our History"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:51
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:90
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/border_style.php:26
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:79
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:55
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/namaz_timings.php:37
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:48
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/products_grid.php:63
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:76
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:64
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:80
+msgid "Element Title"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:54
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/border_style.php:28
+msgid "Enter Element Title Here i.e About Islamic Center"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:61
+msgid "Description Text"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:64
+msgid "Description Text Goes Here i.e Lorem Ipsum"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:70
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:81
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:102
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:100
+msgid "Read More (Link)"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:73
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:83
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:104
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:102
+msgid "Add Text & Link For Button, Leave Blank To Remove"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:79
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/namaz_timings.php:46
+msgid "Intro Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:82
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:91
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/fund_raiser.php:28
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:163
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/namaz_timings.php:48
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:58
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:121
+msgid "Add Image Here for this section From Media Library."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:88
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:109
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/call_to_action.php:26
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/fund_raiser.php:26
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/namaz_timings.php:54
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:56
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:119
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:116
+#: ReduxFramework/theme-options.php:492
+msgid "Background Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:106
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/facts_count_block.php:48
+msgid "Fact Title"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:108
+msgid "Enter Fact Title Here i.e Affliated Institution"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:115
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/facts_count_block.php:57
+msgid "Fact Count"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:117
+msgid "Enter Fact Count Here i.e 2000"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:124
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/facts_count_block.php:66
+msgid "Fact Symbol - Optional"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/about_us.php:126
+msgid "Enter Fact Symbol Here e.g +"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:80
+msgid "Blog & Events"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:93
+msgid "Enter Element Title Here i.e Our Blogs & Events"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:103
+msgid "Enter Element Caption Here i.e Event & Blog"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:112
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/namaz_timings.php:56
+msgid "Add Image Here for this section From Media Library For Background."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:120
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_grid.php:57
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_list.php:57
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:85
+msgid "Number of Posts"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:123
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:155
+msgid "Enter Number of Posts To Fetch i.e 2"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:130
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:162
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_grid.php:66
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_list.php:66
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:115
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/events_grid.php:65
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:99
+msgid "Excerpt Length"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:133
+msgid "Enter Number For Excerpt Length i.e 125"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:139
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:171
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_grid.php:74
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_list.php:74
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/events_grid.php:73
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:72
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:93
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:81
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:107
+msgid "Categories"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:143
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:175
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_grid.php:77
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_list.php:77
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:99
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/events_grid.php:76
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/products_grid.php:74
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:96
+msgid "Select Category From The Dropdown"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:152
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/events_grid.php:56
+msgid "Number of Events"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_events.php:165
+msgid "Enter Number For Excerpt Length i.e 75"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_grid.php:47
+msgid "Blog Style - Grid"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_grid.php:59
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_list.php:59
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:87
+msgid "Enter Number of Posts To Fetch e.g 6"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_grid.php:68
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/events_grid.php:67
+msgid "Enter Number For Excerpt Length e.g 75"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_grid.php:82
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_list.php:82
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/events_grid.php:81
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/products_grid.php:88
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:109
+msgid "Show Pagination"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_grid.php:85
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_list.php:85
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/events_grid.php:84
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:91
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/products_grid.php:91
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:112
+msgid "Yes, please"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_grid.php:86
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_list.php:86
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:113
+msgid "Show Pagination For Blog Posts "
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_list.php:47
+msgid "Blog Style - List"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/blog_style_list.php:68
+msgid "Enter Number For Excerpt Length e.g 205"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/border_style.php:18
+msgid "Border"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/call_to_action.php:18
+msgid "Call To Action "
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/call_to_action.php:29
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:119
+msgid "Add Background Image Here."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/call_to_action.php:34
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:114
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:89
+msgid "Select Icon"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/call_to_action.php:44
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:124
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:99
+msgid "Select Icon from library."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/call_to_action.php:51
+msgid "Phone Number"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/call_to_action.php:53
+msgid "Enter Phone Number For Contact"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/call_to_action.php:60
+msgid "Colored Title"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/call_to_action.php:62
+msgid "Enter Colored Text Title Here i.e Colored Title"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/call_to_action.php:69
+msgid "Enter Caption"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/call_to_action.php:71
+msgid "Enter Caption Text Here i.e Lorem Ipsum"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:48
+msgid "Campaigns"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:59
+msgid "Excerpt Style"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:60
+msgid "Blank Style"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:72
+msgid "Enter Element Caption Here - Need Help For"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:81
+msgid "Enter Element Title Here - Our Campaigns"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:88
+msgid "Element Description"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:90
+msgid "Enter Element Description Here - Lorem Ipsum"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:106
+msgid "Number Of Campaigns"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:108
+msgid "Enter Number Of Campaigns To Display"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:117
+msgid "Add Excerpt Length i.e 250"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:123
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:91
+msgid "Display Pagination"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:125
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:93
+msgid "Yes, Please"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/campaign_grid.php:126
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:94
+msgid "Display Pagination At The End of Section"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/events_grid.php:47
+msgid "Events Grid"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/events_grid.php:58
+msgid "Enter Number of Events To Fetch e.g 6"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/events_grid.php:85
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/products_grid.php:92
+msgid "Show Pagination For Projects "
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/facts_count_block.php:19
+msgid "Facts Count"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/facts_count_block.php:21
+msgid "Custom Made"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/facts_count_block.php:30
+msgid "Facts Background Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/facts_count_block.php:33
+msgid "Add Background Image Here for this section."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/facts_count_block.php:50
+msgid "Enter Fact Title Here i.e Road Traffic Crashes"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/facts_count_block.php:59
+msgid "Enter Fact Count Here i.e 28179"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/facts_count_block.php:68
+msgid "Enter Fact Symbol Here e.g K"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/fund_raiser.php:18
+msgid "Fund Raiser"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/fund_raiser.php:34
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/gallery_layouts.php:38
+msgid "Images"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/fund_raiser.php:37
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/gallery_layouts.php:41
+msgid "Select Images From Media Library"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/gallery_layouts.php:18
+msgid "Gallery Layouts"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:19
+msgid "Info - Contact Form"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:28
+msgid "Contact Caption"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:31
+msgid "Enter Contact Form Box Title Here i.e Have any Questions...!"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:38
+msgid "Contact Title"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:41
+msgid "Add Contact Title Here e.g Get In Touch"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:48
+msgid "Contact Form 7 Shortcode"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:51
+msgid "Add Contact Form 7 Shortcode Here"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:58
+msgid "Enter Map Location Latitude"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:61
+msgid "Enter Location Latitude Here i.e 48.85661"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:68
+msgid "Enter Map Location Logitude"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:71
+msgid "Enter Location Logitude Here i.e 2.35222"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:78
+msgid "Contact Info Title"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:81
+msgid "Enter Contact Info Box Title Here i.e Have any Questions...!"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:88
+msgid "Contact Info Caption"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:91
+msgid "Enter Contact Form Box Title Here i.e Contact Info"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:107
+msgid "Info Title"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:109
+msgid "Enter Info Title Here i.e EMAIL ADDRESS"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:131
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:106
+msgid "Other Icons Class - Optional"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:133
+msgid "Enter Icon Class Here e.g flaticon-glue"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:140
+msgid "Field 1"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:142
+msgid "Enter Info In the Field e.g user@domainname.com"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:149
+msgid "Field 2 - Optional"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:151
+msgid "Enter Info In the Field e.g +(123) 456 7890"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/info_contact_form.php:160
+msgid "Mockup Image"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:57
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:66
+msgid "Enter Title For Element i.e Islamic Scholars"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:64
+msgid "Teachings Count"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:66
+msgid "Enter Number of Teachings/Sermons To Display e.g 3"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:75
+msgid "Select Category To Fetch Teachings From"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:88
+msgid "Adjust Gap"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/islamic_teachings.php:92
+msgid "Remove Spacings From Top If You are using this two times."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/namaz_timings.php:18
+#: includes/headers/headers.php:56 includes/headers/headers.php:158
+#: ReduxFramework/theme-options.php:286
+msgid "Namaz Timings"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/namaz_timings.php:30
+msgid "Enter Element Caption Here i.e Prayer Time"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/namaz_timings.php:39
+msgid "Enter Element Title Here i.e Namaz Timings"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:18
+msgid "Pillars of Islam"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:28
+msgid "Without Parallex"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:29
+msgid "With Parallex"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:41
+msgid "Enter Element Caption Here - About Essential"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:50
+msgid "Enter Element Title Here - Pillars of Islam"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:73
+msgid "Text Title"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:75
+msgid "Enter Text Title Here i.e Salah"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:82
+msgid "Text Caption"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:84
+msgid "Enter Description Text Here i.e (Prayer)"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/pillars_islam.php:108
+msgid "Enter Icon Class Here e.g flaticon-muslim-man-praying"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/products_grid.php:45
+msgid "Products - Grid"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/products_grid.php:56
+msgid "Enter Element Caption Here - Islamic Products"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/products_grid.php:65
+msgid "Enter Element Title Here - WooCommerce Shop"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/products_grid.php:71
+msgid "Product Category"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/products_grid.php:81
+msgid "Products Count"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/products_grid.php:83
+msgid "Enter Number of Products To Display."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:47
+msgid "Services Grid"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:57
+msgid "Image Style"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:58
+msgid "Icon Style"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:69
+msgid "Enter Element Caption Here - What We Offer"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/services_grid.php:78
+msgid "Enter Element Title Here - Our Services"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:46
+msgid "Team Members"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:55
+msgid "Element Caption "
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:57
+msgid "Enter Element Caption Here i.e Meet The Expert"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:73
+msgid "Member Count"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:75
+msgid "Enter Number of Team Members To Display e.g 3"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/team_members.php:84
+msgid "Select Category To Fetch Team Members From"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:50
+msgid "Testimonial Slider"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:61
+msgid "Light Style"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:62
+msgid "Dark Style"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:73
+msgid "Enter Element Caption Here - Some Good Words"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:82
+msgid "Enter Element Title Here - Clients Testimonial"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:90
+msgid "Number Of Testimonials"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:92
+msgid "Enter Number Of Testimonials To Display i.e 3"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:101
+msgid "Enter Number of Excerpt Length"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/reactor-addons-for-vc/modules/testiominal_slider.php:110
+msgid "Select Category To Fetch Testimonials From"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/salat-times/salat-times.php:792
+#: framework/extensions/plugins/ingeniofy/salat-times/salat-times_2.php:695
+msgid "Displays daily salat/namaz timetable for given location."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/twitter_widget.php:35
+msgid "Widget Title:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/twitter_widget.php:41
+msgid "Please visit this link first"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/twitter_widget.php:42
+msgid ""
+"it will take to page where you can make twitter app that will help you to "
+"get some details that you need to activate your twitter widget."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/twitter_widget.php:48
+msgid "Consumer Key"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/twitter_widget.php:56
+msgid "Consumer Secret Key"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/twitter_widget.php:64
+msgid "User Token"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/twitter_widget.php:72
+msgid "User Secret Token"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/twitter_widget.php:80
+msgid ""
+"User Name (without twitter url for example: http://www.twitter.com/Envato "
+"write only Envato): "
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/twitter_widget.php:88
+msgid "Number of Tweets"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/twitter_widget.php:162
+msgid "@"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/twitter_widget.php:164
+msgid " ago"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/about_widget.php:25
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/contact_info_widget.php:26
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/follow_us_widget.php:26
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/information_hours.php:28
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/latest_causes_widget.php:21
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/map_widget.php:21
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/override_categories.php:65
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/popular_widget.php:21
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/quick_links_widget.php:22
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/recent_posts_widget.php:21
+msgid "Title:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/about_widget.php:32
+msgid "Add Description:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/about_widget.php:38
+msgid "Map Title:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/about_widget.php:45
+msgid "Latitude:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/about_widget.php:52
+msgid "Longitude:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/contact_info_widget.php:33
+msgid "Location:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/contact_info_widget.php:40
+msgid "Phone No:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/contact_info_widget.php:47
+msgid "Email Address:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/contact_info_widget.php:54
+msgid "Fax No:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/follow_us_widget.php:33
+msgid "Facebook Link:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/follow_us_widget.php:40
+msgid "Twitter Link:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/follow_us_widget.php:47
+msgid "LinkedIn Link:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/follow_us_widget.php:54
+msgid "Google Plus Link:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/follow_us_widget.php:60
+msgid "Pinterest Link:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/follow_us_widget.php:114
+msgid "Google+"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/follow_us_widget.php:120
+msgid "Pinterest"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/follow_us_widget.php:122
+msgid "Rss Feed"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/information_hours.php:35
+msgid "Description:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/information_hours.php:42
+msgid "Hours Title:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/information_hours.php:49
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/information_hours.php:134
+msgid "Mon-Fri:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/information_hours.php:56
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/information_hours.php:135
+msgid "Saturday:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/information_hours.php:62
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/information_hours.php:136
+msgid "Sunday:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/information_hours.php:68
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/quick_links_widget.php:28
+msgid "Select Post Type:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/information_hours.php:81
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/quick_links_widget.php:41
+msgid "Number of Posts To Display"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/information_hours.php:181
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/quick_links_widget.php:111
+msgid "There is no Post to Show From This Post-Type"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/latest_causes_widget.php:28
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/popular_widget.php:28
+msgid "Select Category:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/latest_causes_widget.php:42
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/popular_widget.php:42
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/recent_posts_widget.php:28
+msgid "Number of Posts To Display:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/map_widget.php:28
+msgid "Add Longitude:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/map_widget.php:36
+msgid "Add Langitude:"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/map_widget.php:135
+msgid "Please Enter Correct Map Details i.e API Key, Latitude, Longitude"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/override_categories.php:16
+msgid "A list of categories, with slightly tweaked output."
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/override_categories.php:17
+msgid "*Categories Custom"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/override_categories.php:23
+msgid "Categories Custom"
+msgstr ""
+
+#: framework/extensions/plugins/ingeniofy/widgets/theme_widgets/override_categories.php:69
+msgid "Show post counts"
+msgstr ""
+
+#: inc/dummy-data/dummy-file.php:33
+msgid ""
+"After you import this demo, you will have to setup the slider separately."
+msgstr ""
+
+#: inc/dummy-data/dummy-file.php:48
+msgid "A special note for this import."
+msgstr ""
+
+#: includes/breadcrumbs.php:13
+msgid "Home"
+msgstr ""
+
+#: includes/breadcrumbs.php:32 includes/breadcrumbs.php:98
+msgid "Archive By Category, "
+msgstr ""
+
+#: includes/breadcrumbs.php:35
+msgid "Search Results For, "
+msgstr ""
+
+#: includes/breadcrumbs.php:96 includes/core-functions.php:256
+#: includes/core-functions.php:262
+msgid "Our Products"
+msgstr ""
+
+#: includes/breadcrumbs.php:126
+msgid "Posts tagged"
+msgstr ""
+
+#: includes/breadcrumbs.php:131
+msgid "Articles Posted by, "
+msgstr ""
+
+#: includes/breadcrumbs.php:134
+msgid "Error 404"
+msgstr ""
+
+#: includes/comment-layout.php:20
+msgid "Pingback:"
+msgstr ""
+
+#: includes/comment-layout.php:22
+msgid "(Edit)"
+msgstr ""
+
+#: includes/comment-layout.php:76
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: includes/comment-layout.php:82
+msgid "at "
+msgstr ""
+
+#: includes/core-functions.php:120
+msgid "Footer"
+msgstr ""
+
+#: includes/core-functions.php:122
+msgid "Add Widgets For Footer Section."
+msgstr ""
+
+#: includes/core-functions.php:131
+msgid "Default Pages Sidebar"
+msgstr ""
+
+#: includes/core-functions.php:133
+msgid "Sidebar for Index, Search, Archive Pages."
+msgstr ""
+
+#: includes/core-functions.php:161
+msgid "Place Your Widgets Here."
+msgstr ""
+
+#: includes/core-functions.php:264
+#, php-format
+msgid "%s"
+msgstr ""
+
+#: includes/core-functions.php:376
+msgid "AUTHOR MESSAGE:"
+msgstr ""
+
+#: includes/core-functions.php:385 includes/footers/footers.php:194
+#: includes/headers/headers.php:510
+msgid "Linkedin"
+msgstr ""
+
+#: includes/core-functions.php:414
+msgid "Full Name *"
+msgstr ""
+
+#: includes/core-functions.php:419
+msgid "Email *"
+msgstr ""
+
+#: includes/core-functions.php:423
+msgid "Subject *"
+msgstr ""
+
+#: includes/core-functions.php:427
+msgid "Comments *"
+msgstr ""
+
+#: includes/core-functions.php:430
+msgid "Leave Your Comments"
+msgstr ""
+
+#: includes/core-functions.php:536
+msgid "Share This Post:"
+msgstr ""
+
+#: includes/pagination.php:171
+msgid "<"
+msgstr ""
+
+#: includes/pagination.php:181
+msgid ">"
+msgstr ""
+
+#: includes/plugins.php:28
+msgid "Redux Framework"
+msgstr ""
+
+#: includes/plugins.php:29
+msgid "redux-framework"
+msgstr ""
+
+#: includes/plugins.php:36
+msgid "Event Manager"
+msgstr ""
+
+#: includes/plugins.php:37
+msgid "events-manager"
+msgstr ""
+
+#: includes/plugins.php:44
+msgid "Contact Form 7"
+msgstr ""
+
+#: includes/plugins.php:45
+msgid "contact-form-7"
+msgstr ""
+
+#: includes/plugins.php:51
+msgid "Charitable"
+msgstr ""
+
+#: includes/plugins.php:52
+msgid "charitable"
+msgstr ""
+
+#: includes/plugins.php:58
+msgid "Woocommerce"
+msgstr ""
+
+#: includes/plugins.php:59
+msgid "woocommerce"
+msgstr ""
+
+#: includes/plugins.php:66
+msgid "Elementor"
+msgstr ""
+
+#: includes/plugins.php:67
+msgid "elementor"
+msgstr ""
+
+#: includes/plugins.php:73
+msgid "One Click Demo Import"
+msgstr ""
+
+#: includes/plugins.php:74
+msgid "one-click-demo-import"
+msgstr ""
+
+#: includes/plugins.php:80
+msgid "Slider Revolution"
+msgstr ""
+
+#: includes/plugins.php:81
+msgid "revslider"
+msgstr ""
+
+#: includes/plugins.php:92
+msgid "Ingeniofy"
+msgstr ""
+
+#: includes/plugins.php:93
+msgid "ingeniofy"
+msgstr ""
+
+#: includes/plugins.php:114 includes/tgm/class-tgm-plugin-activation.php:334
+msgid "Install Required Plugins"
+msgstr ""
+
+#: includes/plugins.php:115 includes/tgm/class-tgm-plugin-activation.php:335
+msgid "Install Plugins"
+msgstr ""
+
+#: includes/plugins.php:116 includes/tgm/class-tgm-plugin-activation.php:337
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: includes/plugins.php:117 includes/tgm/class-tgm-plugin-activation.php:340
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: includes/plugins.php:118 includes/tgm/class-tgm-plugin-activation.php:343
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/plugins.php:118
+#, php-format
+msgid "This theme requires the following plugins: %1$s."
+msgstr ""
+
+#: includes/plugins.php:119 includes/tgm/class-tgm-plugin-activation.php:349
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/plugins.php:119
+#, php-format
+msgid "This theme recommends the following plugins: %1$s."
+msgstr ""
+
+#: includes/plugins.php:120
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to install the %s plugin. "
+"Contact the administrator of this site for help on getting the plugin "
+"installed."
+msgstr ""
+
+#: includes/plugins.php:120
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to install the %s "
+"plugins. Contact the administrator of this site for help on getting the "
+"plugins installed."
+msgstr ""
+
+#: includes/plugins.php:121 includes/tgm/class-tgm-plugin-activation.php:367
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/plugins.php:121
+#, php-format
+msgid "The following required plugins are currently inactive: %1$s."
+msgstr ""
+
+#: includes/plugins.php:122 includes/tgm/class-tgm-plugin-activation.php:373
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/plugins.php:122
+#, php-format
+msgid "The following recommended plugins are currently inactive: %1$s."
+msgstr ""
+
+#: includes/plugins.php:123
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to activate the %s "
+"plugin. Contact the administrator of this site for help on getting the "
+"plugin activated."
+msgstr ""
+
+#: includes/plugins.php:123
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to activate the %s "
+"plugins. Contact the administrator of this site for help on getting the "
+"plugins activated."
+msgstr ""
+
+#: includes/plugins.php:124 includes/tgm/class-tgm-plugin-activation.php:355
+#, php-format
+msgid ""
+"The following plugin needs to be updated to its latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgid_plural ""
+"The following plugins need to be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/plugins.php:124
+#, php-format
+msgid ""
+"The following plugins need to be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr ""
+
+#: includes/plugins.php:125
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to update the %s plugin. "
+"Contact the administrator of this site for help on getting the plugin "
+"updated."
+msgstr ""
+
+#: includes/plugins.php:125
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to update the %s plugins. "
+"Contact the administrator of this site for help on getting the plugins "
+"updated."
+msgstr ""
+
+#: includes/plugins.php:126 includes/tgm/class-tgm-plugin-activation.php:378
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/plugins.php:126
+msgid "Begin installing plugins"
+msgstr ""
+
+#: includes/plugins.php:127
+msgid "Activate installed plugin"
+msgstr ""
+
+#: includes/plugins.php:127
+msgid "Activate installed plugins"
+msgstr ""
+
+#: includes/plugins.php:128 includes/tgm/class-tgm-plugin-activation.php:392
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: includes/plugins.php:129 includes/tgm/class-tgm-plugin-activation.php:394
+#: includes/tgm/class-tgm-plugin-activation.php:3244
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: includes/plugins.php:130
+#, php-format
+msgid "All plugins installed and activated successfully. %s"
+msgstr ""
+
+#: includes/footers/footers.php:20
+msgid "Footer Texture"
+msgstr ""
+
+#: includes/footers/footers.php:79 includes/footers/footers.php:116
+#: ReduxFramework/theme-options.php:519
+msgid "Copyright 2020, "
+msgstr ""
+
+#: includes/footers/footers.php:79 includes/footers/footers.php:116
+#: ReduxFramework/theme-options.php:519
+msgid "All Rights Reserved"
+msgstr ""
+
+#: includes/headers/headers.php:48 includes/headers/headers.php:149
+msgid "Follow us:"
+msgstr ""
+
+#: includes/headers/headers.php:79 includes/headers/headers.php:243
+msgid "Call Us:"
+msgstr ""
+
+#: includes/headers/headers.php:83 includes/headers/headers.php:247
+msgid "Email: "
+msgstr ""
+
+#: includes/headers/headers.php:352
+msgid "Instagram"
+msgstr ""
+
+#: includes/headers/headers.php:515
+msgid "Vimeo"
+msgstr ""
+
+#: includes/headers/headers.php:520
+msgid "Youtube Play"
+msgstr ""
+
+#: includes/post-layouts/list-style.php:21
+#: includes/post-layouts/post-layouts.php:32
+#, php-format
+msgctxt "comments"
+msgid "One Comment"
+msgid_plural "%1$s Comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/post-layouts/list-style.php:54
+#: includes/post-layouts/list-style.php:97
+#: includes/post-layouts/list-style.php:139
+#: includes/post-layouts/post-layouts.php:64
+#: includes/post-layouts/post-layouts.php:104
+#: includes/post-layouts/post-layouts.php:146
+msgid "Read Post"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:339
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:361
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:383
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:388
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:393
+#: includes/tgm/class-tgm-plugin-activation.php:912
+#: includes/tgm/class-tgm-plugin-activation.php:2618
+#: includes/tgm/class-tgm-plugin-activation.php:3665
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:395
+#: includes/tgm/class-tgm-plugin-activation.php:3037
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:397
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:399
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:401
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:402
+msgid "Dismiss this notice"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:403
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:404
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:607
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:608
+msgid "Update Required"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:1019
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:1019
+#: includes/tgm/class-tgm-plugin-activation.php:1022
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:1022
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:1206
+#: includes/tgm/class-tgm-plugin-activation.php:3033
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2067
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2358
+msgid "Required"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2361
+msgid "Recommended"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2377
+msgid "WordPress Repository"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2380
+msgid "External Source"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2383
+msgid "Pre-Packaged"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2400
+msgid "Not Installed"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2404
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2406
+msgid "Active"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2412
+msgid "Required Update not Available"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2415
+msgid "Requires Update"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2418
+msgid "Update recommended"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2427
+#, php-format
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2473
+#, php-format
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2477
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2481
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2485
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2567
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2575
+msgid "Installed version:"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2583
+msgid "Minimum required version:"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2595
+msgid "Available version:"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2618
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2632
+msgid "Plugin"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2633
+msgid "Source"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2634
+msgid "Type"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2638
+msgid "Version"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2639
+msgid "Status"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2688
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2693
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2699
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2769
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2802
+msgid "Install"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2808
+msgid "Update"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2811
+msgid "Activate"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2842
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2844
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2885
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2887
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:2993
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3019
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3243
+msgid "Plugin activation failed."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3583
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3586
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3588
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3592
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3594
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3594
+#: includes/tgm/class-tgm-plugin-activation.php:3602
+msgid "Show Details"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3594
+#: includes/tgm/class-tgm-plugin-activation.php:3602
+msgid "Hide Details"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3595
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3597
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3600
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3602
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3603
+msgid "All installations have been completed."
+msgstr ""
+
+#: includes/tgm/class-tgm-plugin-activation.php:3605
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:33 ReduxFramework/theme-options.php:34
+msgid "Theme Options"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:125
+msgid "demo"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:132
+msgid "Like us on Facebook"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:137
+msgid "Follow us on Twitter"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:142
+msgid "Find us on LinkedIn"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:153
+msgid "Welcome To WordPress Theme Options Panel"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:155
+msgid "Welcome To Forum Press WordPress Theme Options Panel"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:159
+msgid " "
+msgstr ""
+
+#: ReduxFramework/theme-options.php:175
+msgid "Theme Information 1"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:176 ReduxFramework/theme-options.php:181
+msgid "<p>This is the tab content, HTML is allowed.</p>"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:180
+msgid "Theme Information 2"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:187
+msgid "<p>This is the sidebar content, HTML is allowed.</p>"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:207
+msgid "General Settings"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:211
+msgid "Theme General Settings"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:217
+msgid "Logo"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:219 ReduxFramework/theme-options.php:230
+msgid "Upload your logo Recommended image size:216x102"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:220
+msgid "Upload your logo"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:228
+msgid "Mobile Logo"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:231
+msgid "Upload your Mobile Device Logo"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:238
+msgid "Logo Width (In Pixels)"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:239
+msgid "Add Logo Width In Pixels"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:240
+msgid "Add Logo Width In Pixels Here, i.e 216"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:247
+msgid "Logo Height (In Pixels)"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:248
+msgid "Add Logo Height In Pixels"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:249
+msgid "Add Logo Height In Pixels Here, i.e 102"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:257
+msgid "Header Settings"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:259
+msgid "Manage Header Sections!"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:265
+msgid "Top Bar Settings"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:269
+msgid "Top Bar News & Other Settings"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:277
+msgid "Header TopBar"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:278
+msgid "Turn on/off Top Bar From Here"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:287
+msgid ""
+"Namaz Timings in Top Bar (Change Country Location from Settings > Salat "
+"Times)"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:295
+msgid "Header Curves"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:296
+msgid "Enable/Disable Header Curves From Here"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:305
+msgid "Display Search"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:306
+msgid "Turn on/off Search Button From Header."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:314
+msgid "Add Location Field Text"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:315
+msgid "Add Location Text Here, e.g New Orleans, Jamia Mosque"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:316
+msgid "New Orleans, Jamia Mosque"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:322
+msgid "Open Time"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:323
+msgid "Open Time Here."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:324
+msgid "Add Open Time Here e.g Mon - Sat 8:00 - 18:00"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:325
+msgid "Mon - Sat 8:00 - 18:00"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:332
+msgid "Donation Button"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:333
+msgid "Add Donation Button Text"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:334
+msgid "Add Donation Button Text Here, e.g Make Donation"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:335
+msgid "Make Donation"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:341
+msgid "Donation Page URL"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:342
+msgid "Add Donation Page URL."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:343
+msgid "Add Donation Page Address Here"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:350
+msgid "Social Icons"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:351
+msgid "Turn on/off Top Bar Social Icons From Here (For Header 2)"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:359
+msgid "Contact Number"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:360
+msgid "Add Contact Number Here"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:361
+msgid "Add Contact Number Here, e.g +(00) 123-345-11"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:368
+msgid "Email ID"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:369
+msgid "Add Email ID For Contact."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:370
+msgid "Add Email Address Here"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:378 ReduxFramework/theme-options.php:389
+msgid "Header Background"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:382
+msgid "Upload Inner Header/Breadcrumb Background Image Here"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:392
+msgid "Upload Inner Header Background Image"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:393
+msgid "Upload Inner Header Background Image Here"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:403 ReduxFramework/theme-options.php:405
+msgid "Color Selection"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:412
+msgid "Primary Color"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:413
+msgid "Pick a Primary Color default: #d1ad3c"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:422
+msgid "Secondary Color"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:423
+msgid "Pick a Secondary Color default: #5d2b00"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:432
+msgid "Select Background Type"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:433
+msgid "Background Type For Whole Site"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:434
+msgid "Please select background pattern or background color.."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:437
+msgid "Color"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:438
+msgid "Pattren"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:447
+msgid "Body Background"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:448
+msgid "Only Applicable If you selected Color from Background Type."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:457
+msgid "Body Pattern"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:458
+msgid "Only Applicable if you selected Pattern From Background Type."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:461
+msgid "Pattern 1"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:465
+msgid "Pattern 2"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:469
+msgid "Pattern 3"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:473
+msgid "Pattern 4"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:477
+msgid "Pattern 5"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:481
+msgid "Pattern 6"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:495
+msgid "Upload Background Image For Body Background"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:496
+msgid "Only Applicable if you selected Background Image From Background Type."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:506
+msgid "Footer Settings"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:510
+msgid "You can find all your Footer Settings here."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:515
+msgid "CopyRight Text - HTML Validated"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:516
+msgid "Custom HTML Allowed (wp_kses)"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:517
+msgid ""
+"You can have html in it as well. Allowed Tags Includes a, br, em, strong."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:535
+msgid "Widget Layout"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:536
+msgid "Select Footer Widget Layout"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:537
+msgid "Please select footer widget layout from here."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:550
+msgid "Newsletter Title"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:551
+msgid "Add Newsletter Title In Footer"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:552
+msgid "Add Newsletter Title Here  e.g Subscribe, For Weekly Updates"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:553
+msgid "Subscribe, For Weekly Updates"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:559
+msgid "Add MailPoet Shortcode #"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:560
+msgid "Add Form Shortcode Number Only"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:561
+msgid "Add Form Shortcode Number Only, e.g 1"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:570
+msgid "Sidebars"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:572
+msgid "You Can Add Unlimited Sidebars From Here."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:578
+msgid "Unlimited Sidebars"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:579
+msgid "Add Sidebar Name Here, It will be added."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:580
+msgid "New Sidebar Will Appear In Appearence > Widgets Panel."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:587
+msgid "Default Page Layout"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:588
+msgid "Index, Search, Archive Layout. Default Sidebar Will Be Used"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:595
+msgid "No Sidebar"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:610
+msgid "Social Links"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:612
+msgid "Put Social Profile Links Here"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:619
+msgid "Twitter Page URL"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:620 ReduxFramework/theme-options.php:630
+#: ReduxFramework/theme-options.php:640 ReduxFramework/theme-options.php:650
+#: ReduxFramework/theme-options.php:660 ReduxFramework/theme-options.php:670
+msgid "This must be a URL."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:621
+msgid "Twitter Profile Page URL"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:629
+msgid "Facebook Page URL"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:631
+msgid "Facebook Profile Page URL"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:639
+msgid "Google+ Page URL"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:641
+msgid "Google+ Profile Page URL"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:649
+msgid "LinkedIn Page URL"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:651
+msgid "LinkedIn Profile Page URL"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:659
+msgid "Instagram Page URL"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:661
+msgid "Instagram Profile Page URL"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:669
+msgid "Youtube Page URL"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:671
+msgid "Youtube Profile Page URL"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:680
+msgid "Fonts"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:682
+msgid "Select Fonts for your Website"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:688
+msgid "H1 Font"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:689 ReduxFramework/theme-options.php:708
+#: ReduxFramework/theme-options.php:726 ReduxFramework/theme-options.php:745
+#: ReduxFramework/theme-options.php:763 ReduxFramework/theme-options.php:781
+msgid "Specify the headings font properties."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:707
+msgid "H2 Font"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:725
+msgid "H3 Font"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:744
+msgid "H4 Font"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:762
+msgid "H5 Font"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:780
+msgid "H6 Font"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:798
+msgid "Body Font"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:799
+msgid "Specify the body font properties."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:817
+msgid "Nav Menu Font"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:818
+msgid "Specify the Navigantion Menu font properties."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:837
+msgid "Misc Settings"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:841
+msgid "You can find all your Miscellenous Settings here."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:846
+msgid "RTL Layout"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:847
+msgid "Turn on/off RTL Display of Theme."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:855
+msgid "Google Map API Key"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:856
+msgid "Add Google Map API Key Here."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:857
+msgid ""
+"You can get API Key From https://developers.google.com/maps/documentation/"
+"javascript/get-api-key."
+msgstr ""
+
+#: ReduxFramework/theme-options.php:903
+msgid "The compiler hook has run!"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:931
+msgid "your custom error message"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:936
+msgid "your custom warning message"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:964
+msgid "Section via hook"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:965
+msgid ""
+"<p class=\"description\">This is a section created by adding a filter to the "
+"sections array. Can be used by child themes to add/remove sections from the "
+"options.</p>"
+msgstr ""
+
+#: ReduxFramework/theme-options.php:991
+msgid "Testing filter hook!"
+msgstr ""

@@ -1,0 +1,156 @@
+[16-Oct-2025 20:00:59 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[30-Oct-2025 08:42:01 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[10-Nov-2025 04:51:43 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[11-Nov-2025 15:05:22 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[20-Nov-2025 17:36:03 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[23-Nov-2025 02:28:55 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[26-Nov-2025 23:09:15 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[15-Dec-2025 20:15:56 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[30-Dec-2025 03:51:10 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[02-Jan-2026 08:48:23 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[03-Jan-2026 07:25:34 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[01-Feb-2026 15:06:10 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[05-Mar-2026 15:09:29 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[06-Mar-2026 12:34:31 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[10-Mar-2026 23:45:23 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[11-Mar-2026 16:19:05 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[13-Mar-2026 02:24:47 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[13-Mar-2026 04:47:59 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[15-Mar-2026 00:45:34 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[18-Mar-2026 23:57:30 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[19-Mar-2026 00:09:53 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[19-Mar-2026 05:07:47 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[21-Mar-2026 16:04:07 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[28-Mar-2026 15:04:01 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[03-Apr-2026 06:43:36 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[06-Apr-2026 22:21:59 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[07-Apr-2026 03:05:36 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[08-Apr-2026 19:16:03 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[11-Apr-2026 17:03:02 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[12-Apr-2026 11:26:40 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[15-Apr-2026 07:04:39 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[17-Apr-2026 02:54:41 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[18-Apr-2026 13:28:04 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[20-Apr-2026 18:56:58 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[27-Apr-2026 01:03:34 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[29-Apr-2026 04:28:30 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[29-Apr-2026 23:07:13 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[04-May-2026 00:09:33 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17
+[11-May-2026 17:29:56 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17

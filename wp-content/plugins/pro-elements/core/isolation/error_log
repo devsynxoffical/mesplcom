@@ -1,0 +1,4 @@
+[08-Aug-2026 00:27:38 UTC] PHP Fatal error:  Uncaught Error: Interface 'ElementorPro\Core\Isolation\Wordpress_Adapter_Interface' not found in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/core/isolation/wordpress-adapter.php:5
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/core/isolation/wordpress-adapter.php on line 5

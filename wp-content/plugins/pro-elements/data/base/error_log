@@ -1,0 +1,8 @@
+[09-Apr-2026 11:59:41 UTC] PHP Fatal error:  Uncaught Error: Class 'Elementor\Data\Base\Controller' not found in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/data/base/controller.php:6
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/data/base/controller.php on line 6
+[27-Jul-2026 17:38:34 UTC] PHP Fatal error:  Uncaught Error: Class 'Elementor\Data\Base\Controller' not found in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/data/base/controller.php:6
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/data/base/controller.php on line 6

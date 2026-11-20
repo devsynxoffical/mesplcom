@@ -1,0 +1,12 @@
+[20-Mar-2026 04:59:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home2/mesplcom/public_html/wp-includes/blocks/latest-posts.php:240
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/blocks/latest-posts.php on line 240
+[20-Mar-2026 04:59:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home2/mesplcom/public_html/wp-includes/blocks/rss.php:145
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/blocks/rss.php on line 145
+[20-Mar-2026 04:59:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home2/mesplcom/public_html/wp-includes/blocks/search.php:213
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-includes/blocks/search.php on line 213

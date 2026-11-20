@@ -1,0 +1,48 @@
+
+---Downloaded files---
+The import files for: Demo Import were successfully downloaded!
+Initial max execution time = 300
+Files info:
+Site URL = https://mespl.com.pk
+Data file = /home2/mesplcom/public_html/wp-content/uploads/2024/11/demo-content-import-file_2024-11-12__18-25-33.xml
+Widget file = /home2/mesplcom/public_html/wp-content/uploads/2024/11/demo-widgets-import-file_2024-11-12__18-25-33.json
+Customizer file = not defined!
+Redux files:
+kriate_options -> /home2/mesplcom/public_html/wp-content/uploads/2024/11/demo-redux-import-file_0-2024-11-12__18-25-33.json 
+
+
+---Importing widgets---
+Default Pages Sidebar : 
+
+*Author Info - About Me - Imported
+Search - Keyword - Imported
+*Categories Custom - Category - Imported
+*Image &amp; Video Widget - No Title - Imported
+
+Footer - Space 1 : 
+
+*About Info - No Title - Imported
+
+Footer - Space 2 : 
+
+Navigation Menu - ABOUT US - Imported
+
+Footer - Space 3 : 
+
+Navigation Menu - SUPPORT - Imported
+
+Footer - Space 4 : 
+
+Navigation Menu - QUICK LINKS - Imported
+
+Footer - Space 5 : 
+
+Navigation Menu - Consultation - Imported
+
+
+
+---Importing Redux settings---
+Redux settings import for: kriate_options finished successfully!
+
+---ocdi/after_import---
+

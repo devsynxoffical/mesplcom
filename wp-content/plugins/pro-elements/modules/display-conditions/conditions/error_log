@@ -1,0 +1,8 @@
+[07-Sep-2025 09:40:01 UTC] PHP Fatal error:  Uncaught Error: Class 'ElementorPro\Modules\DisplayConditions\Conditions\Base\Title_Condition_Base' not found in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/display-conditions/conditions/page-title-condition.php:7
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/display-conditions/conditions/page-title-condition.php on line 7
+[07-May-2026 04:55:50 UTC] PHP Fatal error:  Uncaught Error: Class 'ElementorPro\Modules\DisplayConditions\Conditions\Base\Title_Condition_Base' not found in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/display-conditions/conditions/page-title-condition.php:7
+Stack trace:
+#0 {main}
+  thrown in /home2/mesplcom/public_html/wp-content/plugins/pro-elements/modules/display-conditions/conditions/page-title-condition.php on line 7
