@@ -1,0 +1,37 @@
+# --- Secrets: never commit ---
+wp-config.php
+.env
+.env.*
+*.pem
+*.key
+
+# --- Server-specific files ---
+.htaccess
+.user.ini
+php.ini
+error_log
+**/error_log
+*.log
+
+# --- Large / generated content (lives on the server, not in git) ---
+wp-content/uploads/
+wp-content/cache/
+wp-content/litespeed/
+wp-content/upgrade/
+wp-content/backups/
+wp-content/ai1wm-backups/
+wp-content/updraft/
+*.sql
+*.sql.gz
+*.zip
+*.tar
+*.tar.gz
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# FTP deploy state file
+.ftp-deploy-sync-state.json

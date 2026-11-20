@@ -1,0 +1,75 @@
+# Deploys the repository to mespl.com.pk over explicit FTPS.
+#
+# Setup (one time):
+#   GitHub repo -> Settings -> Secrets and variables -> Actions -> New repository secret
+#     Name:  FTP_PASSWORD
+#     Value: the password of the FTP account below
+#
+# Run it: Actions tab -> "Deploy to mespl.com.pk (FTP)" -> Run workflow.
+# Leave "dry_run" ticked the first time: it lists what would be uploaded without changing the server.
+
+name: Deploy to mespl.com.pk (FTP)
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (show what would change, upload nothing)"
+        type: boolean
+        default: true
+  # To deploy automatically on every push to main, remove the "#" from the next 3 lines:
+  # push:
+  #   branches: [main]
+
+concurrency:
+  group: ftp-deploy
+  cancel-in-progress: false
+
+env:
+  FTP_SERVER: ftp.mespl.com.pk
+  FTP_USERNAME: devsynx@mespl.com.pk
+  FTP_PORT: 21
+  # Folder on the server, relative to the FTP account's home directory.
+  # "./" = the folder this FTP account opens in. Change it if the account opens above public_html.
+  SERVER_DIR: ./
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Upload changed files over FTPS
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ env.FTP_SERVER }}
+          username: ${{ env.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          port: ${{ env.FTP_PORT }}
+          protocol: ftps
+          local-dir: ./
+          server-dir: ${{ env.SERVER_DIR }}
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+          log-level: standard
+          # Never upload or delete these on the server
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            README.md
+            wp-config.php
+            .htaccess
+            .user.ini
+            php.ini
+            error_log
+            **/error_log
+            wp-content/uploads/**
+            wp-content/cache/**
+            wp-content/litespeed/**
+            wp-content/upgrade/**
+            wp-content/backups/**
+            wp-content/ai1wm-backups/**
+            **/*.sql
+            **/*.zip
+            **/*.log
