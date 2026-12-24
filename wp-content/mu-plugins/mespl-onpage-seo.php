@@ -2,12 +2,12 @@
 /**
  * Plugin Name: MESPL On-Page SEO
  * Description: On-page SEO, AEO and GEO fixes for mespl.com.pk, applied to the page HTML. Nothing in the database is edited; delete this file to undo everything.
- * Version: 1.0.1
+ * Version: 1.1.0
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MESPL_SEO_VERSION', '1.0.1' );
+define( 'MESPL_SEO_VERSION', '1.1.0' );
 
 // Do nothing while an upload is only half finished.
 if ( ! is_readable( __DIR__ . '/mespl-onpage-seo/content.php' ) || ! is_readable( __DIR__ . '/mespl-onpage-seo/transform.php' ) ) {
@@ -33,6 +33,14 @@ add_action(
 	function () {
 		if ( is_feed() || is_robots() || is_embed() || is_customize_preview() || isset( $_GET['elementor-preview'] ) ) {
 			return;
+		}
+
+		// Temporary (302), so the pages can come back once they have real content.
+		$redirects = mespl_seo_redirects();
+		$slug      = is_page() ? get_post_field( 'post_name', get_queried_object_id() ) : '';
+		if ( isset( $redirects[ $slug ] ) && ! is_preview() ) {
+			wp_safe_redirect( home_url( $redirects[ $slug ] ), 302 );
+			exit;
 		}
 
 		$context = array(

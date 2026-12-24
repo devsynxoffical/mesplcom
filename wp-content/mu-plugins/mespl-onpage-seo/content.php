@@ -3,6 +3,14 @@
  * The wording used by transform.php. Edit text here.
  */
 
+/** Page slug => where to send visitors. Remove a line to bring the page back. */
+function mespl_seo_redirects() {
+	return array(
+		'team-members' => '/about-us/',    // Theme demo people.
+		'our-products' => '/our-services/', // Empty page.
+	);
+}
+
 function mespl_seo_categories() {
 	return array(
 		'construction'        => array(
