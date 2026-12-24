@@ -10,7 +10,7 @@ function mespl_seo_transform( $html, array $context ) {
 	}
 	try {
 		$fixed = $html;
-		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links', 'mespl_seo_hide_testimonial', 'mespl_seo_city_section' ) as $step ) {
+		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links', 'mespl_seo_hide_testimonial', 'mespl_seo_city_section', 'mespl_seo_net_billing_text' ) as $step ) {
 			$fixed = $step( $fixed, $context );
 			if ( ! is_string( $fixed ) || '' === $fixed ) {
 				return $html;
@@ -192,6 +192,27 @@ function mespl_seo_city_section( $html, $context ) {
 
 	// HAZECO has run the Hazara region since July 2025. Also corrects the same answer in the FAQ schema.
 	return str_replace( 'It depends on your area: PESCO or HAZECO in the Hazara region.', 'HAZECO, which took over the Hazara region from PESCO in July 2025.', $html );
+}
+
+/** Replaces outdated net metering wording in the page text and in the matching schema. */
+function mespl_seo_net_billing_text( $html ) {
+	if ( false === stripos( $html, 'net metering' ) && false === strpos( $html, 'AEDB' ) ) {
+		return $html;
+	}
+	$map = array();
+	foreach ( mespl_seo_net_billing() as $old => $new ) {
+		$map[ $old ] = $new;
+		// The same text as WordPress and JSON schema write it: curly quotes as entities or unicode escapes.
+		$curly = str_replace( "'", "\u{2019}", $old );
+		foreach ( array( $old, $curly ) as $text ) {
+			$map[ $text ] = $new;
+			$map[ str_replace( "\u{2019}", '&#8217;', $text ) ]    = $new;
+			$map[ trim( json_encode( $text, JSON_UNESCAPED_SLASHES ), '"' ) ] = trim( json_encode( $new, JSON_UNESCAPED_SLASHES ), '"' );
+		}
+	}
+	// strtr takes the longest match first and never rewrites its own output.
+	$html = strtr( $html, $map );
+	return preg_replace( '~>Net metering with ([^<]+)</h2>~', '>Net billing (formerly net metering) with $1</h2>', $html );
 }
 
 function mespl_seo_add_to_head( $html, $tags ) {

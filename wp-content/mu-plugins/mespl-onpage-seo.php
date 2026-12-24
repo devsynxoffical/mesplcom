@@ -2,21 +2,23 @@
 /**
  * Plugin Name: MESPL On-Page SEO
  * Description: On-page SEO, AEO and GEO fixes for mespl.com.pk, applied to the page HTML. Nothing in the database is edited; delete this file to undo everything.
- * Version: 1.2.0
+ * Version: 1.3.0
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MESPL_SEO_VERSION', '1.2.0' );
+define( 'MESPL_SEO_VERSION', '1.3.0' );
 
-// Do nothing while an upload is only half finished.
-if ( ! is_readable( __DIR__ . '/mespl-onpage-seo/content.php' ) || ! is_readable( __DIR__ . '/mespl-onpage-seo/transform.php' ) || ! is_readable( __DIR__ . '/mespl-onpage-seo/cities.php' ) ) {
-	return;
+$mespl_seo_files = array( 'content.php', 'cities.php', 'net-billing.php', 'transform.php' );
+foreach ( $mespl_seo_files as $mespl_seo_file ) {
+	// Do nothing while an upload is only half finished.
+	if ( ! is_readable( __DIR__ . '/mespl-onpage-seo/' . $mespl_seo_file ) ) {
+		return;
+	}
 }
-
-require_once __DIR__ . '/mespl-onpage-seo/content.php';
-require_once __DIR__ . '/mespl-onpage-seo/cities.php';
-require_once __DIR__ . '/mespl-onpage-seo/transform.php';
+foreach ( $mespl_seo_files as $mespl_seo_file ) {
+	require_once __DIR__ . '/mespl-onpage-seo/' . $mespl_seo_file;
+}
 
 // Clear the LiteSpeed page cache once after each new version, so the changes show straight away.
 add_action(
