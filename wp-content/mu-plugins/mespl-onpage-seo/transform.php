@@ -1,0 +1,162 @@
+<?php
+/**
+ * Applies the fixes to a finished HTML page. No WordPress calls, so it can be tested on saved pages.
+ */
+
+/** Returns the fixed page, or the original page untouched if anything goes wrong. */
+function mespl_seo_transform( $html, array $context ) {
+	if ( ! is_string( $html ) || false === stripos( $html, '</head>' ) ) {
+		return $html;
+	}
+	try {
+		$fixed = $html;
+		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links' ) as $step ) {
+			$fixed = $step( $fixed, $context );
+			if ( ! is_string( $fixed ) || '' === $fixed ) {
+				return $html;
+			}
+		}
+		return $fixed;
+	} catch ( Throwable $e ) {
+		return $html;
+	}
+}
+
+/** The registered name is Murawat Engineering Services. */
+function mespl_seo_company_name( $html ) {
+	return preg_replace( '/Marawat(?=(?:\s|%20)+Engineering)/', 'Murawat', $html );
+}
+
+/** The top bar still had the theme demo's links. There are no careers or policy pages to point to. */
+function mespl_seo_topbar_links( $html, $context ) {
+	$html = preg_replace( '~<li\b[^>]*>\s*<a href="https://nauthemes\.com/wp/kriate/[^"]*">(?:Careers|Policy)</a>\s*</li>~', '', $html );
+	return preg_replace( '~<a href="https://nauthemes\.com/wp/kriate/contact-us/">Help Desk</a>~', '<a href="' . $context['home_url'] . 'contact-us/">Help Desk</a>', $html );
+}
+
+/** Rank Math schema: correct author, and no Article type on pages (they have Service and FAQ schema). */
+function mespl_seo_schema( $html, $context ) {
+	return preg_replace_callback(
+		'~(<script type="application/ld\+json" class="rank-math-schema[^"]*">)(.*?)(</script>)~s',
+		function ( $m ) use ( $context ) {
+			$data = json_decode( $m[2], true );
+			if ( ! is_array( $data ) || empty( $data['@graph'] ) ) {
+				return $m[0];
+			}
+			$graph = array();
+			foreach ( $data['@graph'] as $node ) {
+				$type = isset( $node['@type'] ) ? $node['@type'] : '';
+				if ( 'Article' === $type && $context['is_page'] ) {
+					continue;
+				}
+				if ( 'Person' === $type && isset( $node['name'] ) && 'mesplcom' === $node['name'] ) {
+					$node['name'] = 'MESPL Team';
+					unset( $node['sameAs'] );
+					if ( isset( $node['image']['caption'] ) ) {
+						$node['image']['caption'] = 'MESPL Team';
+					}
+				}
+				$graph[] = $node;
+			}
+			$data['@graph'] = $graph;
+			$json           = json_encode( $data, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG );
+			return $json ? $m[1] . $json . $m[3] : $m[0];
+		},
+		$html
+	);
+}
+
+/** Blog and archive titles are H2 in the theme. Make them H1 when the page has none, keeping the H2 look. */
+function mespl_seo_archive_h1( $html ) {
+	if ( preg_match( '/<h1[\s>]/i', $html ) ) {
+		return $html;
+	}
+	return preg_replace_callback(
+		'~<h2((?: class="[^"]*")? itemprop="headline")>(.*?)</h2>~s',
+		function ( $m ) {
+			// The theme only styles H2 here, so carry its look over (the blog title is larger than archive titles).
+			$size = false !== strpos( $m[1], 'class="' ) ? 'clamp(32px,6vw,48px)' : '2.2rem';
+			return '<h1' . $m[1] . ' style="color:#fff;font-weight:700;font-size:' . $size . '">' . $m[2] . '</h1>';
+		},
+		$html,
+		1
+	);
+}
+
+function mespl_seo_category_meta( $html, $context ) {
+	$all = mespl_seo_categories();
+	if ( empty( $all[ $context['category'] ] ) ) {
+		return $html;
+	}
+	$title = htmlspecialchars( $all[ $context['category'] ]['title'], ENT_QUOTES );
+	$html  = preg_replace( '~<title>[^<]*</title>~', '<title>' . $title . '</title>', $html, 1 );
+	$html  = preg_replace( '~(<meta (?:property="og|name="twitter):title" content=")[^"]*~', '${1}' . $title, $html );
+	if ( ! empty( $all[ $context['category'] ]['description'] ) && false === strpos( $html, '<meta name="description"' ) ) {
+		$text = htmlspecialchars( $all[ $context['category'] ]['description'], ENT_QUOTES );
+		$html = mespl_seo_add_to_head( $html, '<meta name="description" content="' . $text . '" /><meta property="og:description" content="' . $text . '" /><meta name="twitter:description" content="' . $text . '" />' );
+	}
+	return $html;
+}
+
+/** Default picture for links shared on WhatsApp, Facebook etc., only when the page has none. */
+function mespl_seo_share_image( $html, $context ) {
+	if ( false !== strpos( $html, 'property="og:image"' ) ) {
+		return $html;
+	}
+	$img = $context['share_img'];
+	return mespl_seo_add_to_head(
+		$html,
+		'<meta property="og:image" content="' . $img . '" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />'
+		. '<meta property="og:image:type" content="image/jpeg" /><meta property="og:image:alt" content="MESPL - Murawat Engineering Services" /><meta name="twitter:image" content="' . $img . '" />'
+	);
+}
+
+/** Answer-first introductions and question headings on the older articles. */
+function mespl_seo_answers( $html, $context ) {
+	$all = mespl_seo_articles();
+	if ( empty( $all[ $context['slug'] ] ) ) {
+		return $html;
+	}
+	$article  = $all[ $context['slug'] ];
+	$headings = $article['headings'];
+	$html     = preg_replace_callback(
+		'~(<h2\b[^>]*>)([^<]*)(</h2>)~',
+		function ( $m ) use ( $headings ) {
+			$key = str_replace( "\u{2019}", "'", trim( html_entity_decode( $m[2], ENT_QUOTES, 'UTF-8' ) ) );
+			return isset( $headings[ $key ] ) ? $m[1] . htmlspecialchars( $headings[ $key ], ENT_NOQUOTES ) . $m[3] : $m[0];
+		},
+		$html
+	);
+	if ( ! empty( $article['intro'] ) ) {
+		$intro = $article['intro'];
+		$html  = preg_replace_callback(
+			'~(</h1>\s*<p class="wp-block-paragraph">)([^<]*)(</p>)~',
+			function ( $m ) use ( $intro ) {
+				// Only replace the introduction this was written for, so later edits in WordPress win.
+				return 0 === strpos( $m[2], $intro['starts'] ) ? $m[1] . $intro['text'] . $m[3] : $m[0];
+			},
+			$html,
+			1
+		);
+	}
+	return $html;
+}
+
+/** Extra links in the "Related pages" list, for guides that few pages link to. */
+function mespl_seo_related_links( $html, $context ) {
+	$all = mespl_seo_related();
+	if ( empty( $all[ $context['slug'] ] ) ) {
+		return $html;
+	}
+	$items = '';
+	foreach ( $all[ $context['slug'] ] as $path => $text ) {
+		if ( ! preg_match( '~<a\b[^>]*href="[^"]*' . preg_quote( $path, '~' ) . '"~', $html ) ) {
+			$items .= '<li><a href="' . $path . '">' . $text . '</a></li>';
+		}
+	}
+	return preg_replace( '~(Related pages</h2>\s*<ul\b[^>]*>)~', '${1}' . $items, $html, 1 );
+}
+
+function mespl_seo_add_to_head( $html, $tags ) {
+	$pos = stripos( $html, '</head>' );
+	return substr( $html, 0, $pos ) . $tags . "\n" . substr( $html, $pos );
+}
