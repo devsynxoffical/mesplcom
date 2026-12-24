@@ -9,6 +9,11 @@ defined( 'ABSPATH' ) || exit;
 
 define( 'MESPL_SEO_VERSION', '1.0.0' );
 
+// Do nothing while an upload is only half finished.
+if ( ! is_readable( __DIR__ . '/mespl-onpage-seo/content.php' ) || ! is_readable( __DIR__ . '/mespl-onpage-seo/transform.php' ) ) {
+	return;
+}
+
 require_once __DIR__ . '/mespl-onpage-seo/content.php';
 require_once __DIR__ . '/mespl-onpage-seo/transform.php';
 
