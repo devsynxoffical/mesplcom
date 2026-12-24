@@ -10,7 +10,7 @@ function mespl_seo_transform( $html, array $context ) {
 	}
 	try {
 		$fixed = $html;
-		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links' ) as $step ) {
+		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links', 'mespl_seo_hide_testimonial' ) as $step ) {
 			$fixed = $step( $fixed, $context );
 			if ( ! is_string( $fixed ) || '' === $fixed ) {
 				return $html;
@@ -154,6 +154,19 @@ function mespl_seo_related_links( $html, $context ) {
 		}
 	}
 	return preg_replace( '~(Related pages</h2>\s*<ul\b[^>]*>)~', '${1}' . $items, $html, 1 );
+}
+
+/** Hides one testimonial that praises a website design, not MESPL's engineering work. */
+function mespl_seo_hide_testimonial( $html ) {
+	$quote = strpos( $html, 'thrilled with the website designed by the team' );
+	if ( false === $quote ) {
+		return $html;
+	}
+	$box   = '<div class="testi-box-wrap">';
+	$start = strrpos( substr( $html, 0, $quote ), $box );
+	$next  = strpos( $html, $box, $quote );
+	// Cut only when another review follows, so the end of this one is certain.
+	return false === $start || false === $next ? $html : substr( $html, 0, $start ) . substr( $html, $next );
 }
 
 function mespl_seo_add_to_head( $html, $tags ) {
