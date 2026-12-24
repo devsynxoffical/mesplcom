@@ -26,6 +26,7 @@ WordPress site for MESPL (Islamabad). Code is deployed to the live server over F
 
 - It loads by itself (must-use plugin); there is nothing to activate in wp-admin.
 - Wording is in `wp-content/mu-plugins/mespl-onpage-seo/content.php`.
+- City page sections are in `wp-content/mu-plugins/mespl-onpage-seo/cities.php`.
 - After changing anything, raise `MESPL_SEO_VERSION` so the LiteSpeed cache is cleared once.
 - `/team-members/` and `/our-products/` redirect (302) until they have real content; see `mespl_seo_redirects()` in `content.php`.
 - It never edits pages in the database. To undo everything, delete the file from the server.

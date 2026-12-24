@@ -10,7 +10,7 @@ function mespl_seo_transform( $html, array $context ) {
 	}
 	try {
 		$fixed = $html;
-		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links', 'mespl_seo_hide_testimonial' ) as $step ) {
+		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links', 'mespl_seo_hide_testimonial', 'mespl_seo_city_section' ) as $step ) {
 			$fixed = $step( $fixed, $context );
 			if ( ! is_string( $fixed ) || '' === $fixed ) {
 				return $html;
@@ -167,6 +167,31 @@ function mespl_seo_hide_testimonial( $html ) {
 	$next  = strpos( $html, $box, $quote );
 	// Cut only when another review follows, so the end of this one is certain.
 	return false === $start || false === $next ? $html : substr( $html, 0, $start ) . substr( $html, $next );
+}
+
+/** Local section on the city pages, placed before "Areas we cover". */
+function mespl_seo_city_section( $html, $context ) {
+	$all = mespl_seo_cities();
+	if ( empty( $all[ $context['slug'] ] ) || false !== strpos( $html, 'mespl-city-guide' ) ) {
+		return $html;
+	}
+	$areas = strpos( $html, '>Areas we cover in ' );
+	$start = false === $areas ? false : strrpos( substr( $html, 0, $areas ), '<section class="elementor-section elementor-top-section' );
+	if ( false === $start ) {
+		return $html;
+	}
+	$city  = $all[ $context['slug'] ];
+	$items = '';
+	foreach ( $city['items'] as $question => $answer ) {
+		$items .= '<div><h3>' . $question . '</h3><p>' . $answer . '</p></div>';
+	}
+	$section = '<style>.mespl-city-guide{max-width:1140px;margin:0 auto;padding:50px 15px}.mespl-city-guide h2{margin:0 0 28px}.mespl-city-guide h3{font-size:20px;line-height:1.35;margin:0 0 10px}'
+		. '.mespl-city-guide p{margin:0}.mespl-city-guide a{color:#c2410c;text-decoration:underline}.mespl-city-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:30px 40px}</style>'
+		. '<section class="mespl-city-guide"><h2>' . $city['heading'] . '</h2><div class="mespl-city-grid">' . $items . '</div></section>';
+	$html = substr( $html, 0, $start ) . $section . substr( $html, $start );
+
+	// HAZECO has run the Hazara region since July 2025. Also corrects the same answer in the FAQ schema.
+	return str_replace( 'It depends on your area: PESCO or HAZECO in the Hazara region.', 'HAZECO, which took over the Hazara region from PESCO in July 2025.', $html );
 }
 
 function mespl_seo_add_to_head( $html, $tags ) {
