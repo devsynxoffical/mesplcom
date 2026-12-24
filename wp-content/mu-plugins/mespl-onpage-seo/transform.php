@@ -212,6 +212,7 @@ function mespl_seo_net_billing_text( $html ) {
 	}
 	// strtr takes the longest match first and never rewrites its own output.
 	$html = strtr( $html, $map );
+	$html = preg_replace( '~(<t[dh]\b[^>]*>\s*(?:<strong>)?)Net metering((?:</strong>)?\s*</t[dh]>)~', '$1Grid export (net billing)$2', $html );
 	return preg_replace( '~>Net metering with ([^<]+)</h2>~', '>Net billing (formerly net metering) with $1</h2>', $html );
 }
 

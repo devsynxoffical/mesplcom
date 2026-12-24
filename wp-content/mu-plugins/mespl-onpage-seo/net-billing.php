@@ -77,7 +77,6 @@ function mespl_seo_net_billing() {
 		'Extra units go to the grid through net metering, and at night you use grid power as normal.' => 'Extra units are sold to the grid under net billing, and at night you use grid power as normal.',
 		'Is net metering possible with a hybrid system?' => 'Can a hybrid system export to the grid?',
 		'and the net metering application is completed with your electricity company.' => 'and the net billing application is completed with your electricity company.',
-		'<td>Net metering</td>'         => '<td>Grid export (net billing)</td>',
 		'sizes each one from the real load and roof space, and helps with net metering.' => 'sizes each one from the real load and roof space, and helps with net billing applications.',
 		'installs and commissions the system, helps with net metering, and' => 'installs and commissions the system, helps with the net billing application, and',
 		'Does MESPL help with net metering?' => 'Does MESPL help with net metering or net billing?',
