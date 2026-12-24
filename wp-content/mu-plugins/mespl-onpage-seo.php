@@ -36,7 +36,7 @@ add_action(
 		}
 
 		// Temporary (302), so the pages can come back once they have real content.
-		$redirects = mespl_seo_redirects();
+		$redirects = function_exists( 'mespl_seo_redirects' ) ? mespl_seo_redirects() : array(); // Missing only mid-upload.
 		$slug      = is_page() ? get_post_field( 'post_name', get_queried_object_id() ) : '';
 		if ( isset( $redirects[ $slug ] ) && ! is_preview() ) {
 			wp_safe_redirect( home_url( $redirects[ $slug ] ), 302 );
