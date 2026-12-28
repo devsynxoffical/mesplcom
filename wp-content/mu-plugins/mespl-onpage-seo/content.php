@@ -180,6 +180,10 @@ function mespl_seo_titles() {
 			'old' => 'Engineering & Solar Company in Sargodha | MESPL',
 			'new' => 'Solar Company in Sargodha: Tube Wells & Homes | MESPL',
 		),
+		'peshawar'                  => array(
+			'old' => 'Engineering & Solar Company in Peshawar | MESPL',
+			'new' => 'Solar Company in Peshawar: Hybrid Solar & Backup | MESPL',
+		),
 		'what-are-mep-services'     => array(
 			'old' => 'What Are MEP Services? Guide for Pakistan Buildings | MESPL',
 			'new' => 'MEP Meaning & Full Form: What Are MEP Services? | MESPL',

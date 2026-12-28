@@ -163,5 +163,44 @@ function mespl_seo_pages() {
 			),
 		),
 	),
+	'peshawar' => array(
+		'text'     => array(
+			'Engineering And Solar Company In Peshawar' => 'Solar Company In Peshawar: Hybrid Solar And Battery Backup',
+			'MESPL is an EPCC company in Peshawar: solar PV, MEP, HVAC, electrical, civil construction, UPS, generators, fire and security systems.' => 'Solar company in Peshawar for homes, shops and offices: hybrid solar with battery backup, free site survey, PESCO application help and maintenance.',
+			'MESPL (Murawat Engineering Services) is an EPCC company providing comprehensive engineering, construction and technical services in Peshawar, Pakistan. Our services include solar PV systems and renewable energy, MEP engineering, HVAC systems, electrical installations, civil construction and renovation, UPS and diesel generators, fire alarm and firefighting systems, CCTV surveillance, access control, electric fencing, telecom infrastructure and facility management. We deliver integrated engineering solutions encompassing design, procurement, installation, testing, commissioning and operation &amp; maintenance (O&amp;M) for residential, commercial and industrial clients. Our technical teams are deployed in Peshawar for site surveys, execution and maintenance.' => 'MESPL (Murawat Engineering Services) is a solar and engineering company working in Peshawar. It designs and installs hybrid solar systems with battery backup, and on-grid systems, for homes, shops and offices, from a free site survey to the PESCO application and maintenance. The same company also handles MEP, HVAC, electrical, civil, UPS, generator, fire and security work.',
+			'UPS and generators for homes, shops and offices in Peshawar.</p>' => 'UPS and generators for homes, shops and offices in Peshawar.</p><p><em>Last updated: 28 December 2026</em></p>',
+			'Our Services In Peshawar' => 'Which Services Does MESPL Provide In Peshawar?',
+			'Solar in Peshawar: backup comes first' => 'Which Solar System Is Best For Load Shedding In Peshawar?',
+			'Net billing (formerly net metering) with PESCO in Peshawar' => 'How Does Net Billing With PESCO Work In Peshawar?',
+			'Areas we cover in Peshawar' => 'Which Areas Of Peshawar Do We Cover?',
+		),
+		'sections' => array(
+			'How Does Net Billing With PESCO Work In Peshawar?' => array(
+				'heading' => 'How Much Battery Backup Do You Need In Peshawar?',
+				'intro'   => 'Multiply the load in watts by the hours of outage, then add spare capacity. The examples below assume that 80 percent of the battery is used. Your own appliances change the figures, so treat them as a first estimate.',
+				'table'   => array(
+					array( 'What stays on', 'Load', 'Outage', 'Battery needed' ),
+					array( 'Home: fans, lights and internet', 'About 300 W', '4 hours', 'About 1.5 kWh' ),
+					array( 'Home: the same, plus a fridge', 'About 500 W', '4 hours', 'About 2.5 kWh' ),
+					array( 'Home: the same, plus a fridge', 'About 500 W', '8 hours', 'About 5 kWh' ),
+					array( 'Home: the same, plus one inverter AC', 'About 1,700 W', '3 hours', 'About 6.5 kWh' ),
+					array( 'Shop: lights, fans and a computer', 'About 400 W', '6 hours', 'About 3 kWh' ),
+					array( 'Small office: computers, lights and fans', 'About 1,000 W', '6 hours', 'About 7.5 kWh' ),
+				),
+			),
+			'Frequently asked questions' => array(
+				'heading' => 'Solar In Peshawar: Questions Before You Buy',
+				'intro'   => 'Short answers for homes, shops and offices that lose power often.',
+				'faqs'    => array(
+					'How do I get advice on a solar system in Peshawar?' => 'Keep three things ready: a photo of a recent PESCO bill, photos of the roof, and a list of what must stay on during load shedding with the hours of outage. Call <a href="tel:+923205726330">+92 320 5726330</a> or send them <a href="https://wa.me/923395151055">on WhatsApp</a>, and MESPL will arrange a site survey before giving a written quotation.',
+					'What makes a good solar company in Peshawar?' => 'It asks about your outages before it talks about panels. It should size the battery from your load and hours, name the inverter, battery and panel models, separate the backup circuits from the rest of the house, and explain who will visit if a fault appears. Our guide to <a href="/how-to-choose-solar-company-pakistan/">choosing a solar company</a> has the full list.',
+					'Is a lithium or tubular battery better for long outages?' => 'Lithium usually suits long or repeated outages, because it charges faster, can be used more deeply and needs no water. A tubular battery costs less at the start but takes longer to recharge, which is a problem when the supply returns for only a short time. Compare <a href="/lithium-vs-tubular-battery-solar/">lithium and tubular batteries</a>.',
+					'Does a hybrid system still work when the voltage is low?' => 'Yes, in most cases. A hybrid inverter accepts grid power only within a set voltage range. When the supply drops below it, the inverter runs the house from solar and battery instead. Tell the engineer about low voltage at your address, so the inverter and its settings are chosen for it.',
+					'How can I check that panels from a dealer are genuine?' => 'Ask for the brand, model and serial numbers in writing before you pay, and check them with the manufacturer or its official distributor. Compare the label on the back of each panel with the invoice when they arrive. Keep the warranty document, because a warranty without matching serial numbers is hard to claim.',
+					'What size hybrid system does a Peshawar home need?' => 'A 5 marla home usually needs 3kW to 5kW and a 10 marla home 6kW to 8kW. A hybrid system must also recharge the battery during the day, so homes with long outages are often at the upper end. Check your own figures with the <a href="/solar-system-size-calculator/">solar system size calculator</a>.',
+				),
+			),
+		),
+	),
 	);
 }
