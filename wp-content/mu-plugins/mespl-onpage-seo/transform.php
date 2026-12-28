@@ -10,7 +10,7 @@ function mespl_seo_transform( $html, array $context ) {
 	}
 	try {
 		$fixed = $html;
-		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_page_title', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links', 'mespl_seo_hide_testimonial', 'mespl_seo_city_section', 'mespl_seo_net_billing_text', 'mespl_seo_page_content' ) as $step ) {
+		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_page_title', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links', 'mespl_seo_hide_testimonial', 'mespl_seo_city_section', 'mespl_seo_net_billing_text', 'mespl_seo_page_content', 'mespl_seo_whatsapp_number', 'mespl_seo_blog_font' ) as $step ) {
 			$fixed = $step( $fixed, $context );
 			if ( ! is_string( $fixed ) || '' === $fixed ) {
 				return $html;
@@ -293,4 +293,45 @@ function mespl_seo_page_content( $html, $context ) {
 function mespl_seo_add_to_head( $html, $tags ) {
 	$pos = stripos( $html, '</head>' );
 	return substr( $html, 0, $pos ) . $tags . "\n" . substr( $html, $pos );
+}
+
+/**
+ * The buttons and the footer use +92 339 5151055 for WhatsApp, but some texts gave the call number for it.
+ */
+function mespl_seo_whatsapp_number( $html, $context ) {
+	$call = '+92 320 5726330';
+	$chat = '+92 339 5151055';
+	$old  = '\+92 320 5726330';
+	$html = preg_replace(
+		array(
+			'~\b(call) or WhatsApp( MESPL)?( on| at)? ' . $old . ' or (\+92 313 5939170), or email~i',
+			'~\b(call) or WhatsApp( MESPL)?( on| at)? ' . $old . '(?=,? (?:or )?email)~i',
+			'~\b(call) or WhatsApp( MESPL)?( on| at)? ' . $old . '~i',
+			'~\b((?:on|by) WhatsApp (?:on|at)) ' . $old . '~',
+			'~\bThe phone and WhatsApp number is ' . $old . '~',
+			'~(>Phone and WhatsApp</td><td[^>]*>)' . $old . '~',
+		),
+		array(
+			'$1$2$3 ' . $call . ' or $4, WhatsApp ' . $chat . ', or email',
+			'$1$2$3 ' . $call . ', WhatsApp ' . $chat,
+			'$1$2$3 ' . $call . ' or WhatsApp ' . $chat,
+			'$1 ' . $chat,
+			'The phone number is ' . $call . ' and the WhatsApp number is ' . $chat,
+			'$1Call ' . $call . ', WhatsApp ' . $chat,
+		),
+		$html
+	);
+	return $html;
+}
+
+/**
+ * The theme uses the Poppins font but never loads it. Elementor loads it on its own pages only.
+ */
+function mespl_seo_blog_font( $html, $context ) {
+	if ( false !== strpos( $html, 'class="elementor elementor-' ) || false !== stripos( $html, 'Poppins:' ) ) {
+		return $html;
+	}
+	// A link of its own: LiteSpeed serves a cached copy of the theme's font link, so changing that one has no effect.
+	$link = '<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:400,500,600,700&#038;display=swap">';
+	return preg_replace( '~</head>~i', $link . '</head>', $html, 1 );
 }

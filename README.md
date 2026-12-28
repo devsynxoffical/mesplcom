@@ -29,6 +29,7 @@ WordPress site for MESPL (Islamabad). Code is deployed to the live server over F
 - City page sections are in `wp-content/mu-plugins/mespl-onpage-seo/cities.php`.
 - Net metering corrections are in `wp-content/mu-plugins/mespl-onpage-seo/net-billing.php`; check NEPRA rules and the export rate there from time to time.
 - New content for single pages (waterproofing, Faisalabad, Rawalpindi, Sargodha, Peshawar, UPS, HVAC system types) is in `wp-content/mu-plugins/mespl-onpage-seo/pages.php`.
+- The WhatsApp number in texts (0339, the same as the buttons and the footer) and the Poppins font on blog pages are fixed at the end of `wp-content/mu-plugins/mespl-onpage-seo/transform.php`.
 - After changing anything, raise `MESPL_SEO_VERSION` so the LiteSpeed cache is cleared once.
 - `/team-members/` and `/our-products/` redirect (302) until they have real content; see `mespl_seo_redirects()` in `content.php`.
 - It never edits pages in the database. To undo everything, delete the file from the server.
