@@ -202,5 +202,41 @@ function mespl_seo_pages() {
 			),
 		),
 	),
+	'ups-sales-services' => array(
+		'text'     => array(
+			'UPS Sales, Installation And Prices In Pakistan' => 'UPS Sales, Installation And Repair In Pakistan',
+			'Get today&#039;s UPS price in Pakistan for home and online UPS and battery banks. MESPL supplies, installs and repairs UPS. Ask for a quote on WhatsApp.' => 'UPS sales, installation, repair and battery replacement in Pakistan for homes, shops, offices and hospitals. Get today&#039;s price for your load on WhatsApp.',
+			'Comparing UPS prices in Pakistan? MESPL supplies, installs and maintains home and online UPS systems and battery banks, and confirms today&#8217;s price for your exact load on WhatsApp, because prices change with the dollar rate.' => 'MESPL (Murawat Engineering Services) sells, installs, repairs and maintains UPS systems in Pakistan. It covers home UPS, online UPS and battery banks for homes, shops, offices, banks and hospitals, including UPS bought from other companies. UPS prices change with the dollar rate, so MESPL confirms today&#8217;s price for your exact load on WhatsApp.',
+			'Last updated: 20 December 2026' => 'Last updated: 28 December 2026',
+			'<li>Parts Cleaning and</li><li>Refurbishment</li>' => '<li>Parts Cleaning and Refurbishment</li>',
+			'"serviceType": "UPS sales, installation and maintenance"' => '"serviceType": ["UPS sales", "UPS installation", "UPS repair", "UPS maintenance", "UPS battery replacement"]',
+		),
+		'sections' => array(
+			'Which UPS Type Suits Your Load?' => array(
+				'heading' => 'What Size UPS And Battery Do You Need?',
+				'intro'   => 'These examples use the same formula as our <a href="/ups-battery-backup-calculator/">UPS battery backup calculator</a>, with lead-acid batteries. They are first estimates. Fridges, pumps and motors draw extra power when they start, so they can need a larger UPS.',
+				'table'   => array(
+					array( 'What you want to run', 'UPS size', 'Battery bank', 'Load and backup' ),
+					array( 'Home: fans, lights and router', 'At least 500 VA', 'About 235 Ah at 12 V', '300 W for 4 hours' ),
+					array( 'Home: the same, plus a fridge', 'At least 800 VA', 'About 200 Ah at 24 V', '500 W for 4 hours' ),
+					array( 'Shop: lights, computer and CCTV', 'At least 1.25 kVA', 'About 235 Ah at 24 V', '800 W for 3 hours' ),
+					array( 'Office: several computers and network', 'At least 2.5 kVA, online', 'About 150 Ah at 48 V', '1,500 W for 2 hours' ),
+					array( 'Small server rack', 'At least 4 kVA, online', 'About 120 Ah at 48 V', '2,400 W for 1 hour' ),
+				),
+			),
+			'UPS Systems: Common Questions' => array(
+				'heading' => 'UPS Shop, Installation And Repair: What Buyers Ask',
+				'intro'   => 'Short answers to read before you buy a new UPS or pay for a repair.',
+				'faqs'    => array(
+					'Where can I find a UPS installer or repair service near me?' => 'MESPL is based in PWD Society, Islamabad, and also works in other cities. See the pages for <a href="/locations/islamabad/ups/">UPS in Islamabad</a>, <a href="/locations/lahore/ups/">Lahore</a> and <a href="/locations/karachi/ups/">Karachi</a>, or <a href="/locations/">all cities we serve</a>. Call <a href="tel:+923205726330">+92 320 5726330</a> to check a visit to your address.',
+					'Should I repair my UPS or replace it?' => 'Test the batteries first, because weak batteries are a common reason for short backup and cost less than a new UPS. Repair usually makes sense when the fault is small and parts are available. Replace the UPS when faults keep returning, parts are hard to find, or your load has grown beyond its rating.',
+					'Why does my UPS keep beeping or switch off early?' => 'The usual causes are weak batteries, too much load, a loose battery connection or a charging fault. Switch off heavy appliances and see if the alarm stops. If it continues, note the light or error code and call a technician. Do not open the UPS yourself, because it can hold a dangerous voltage even when unplugged.',
+					'Can I get an APC or other branded UPS repaired?' => 'MESPL repairs UPS systems supplied by other companies. Send the brand, model and fault code, so the engineer can check whether parts are available. If the UPS is still under warranty, contact the seller or the brand’s authorised service centre first, because a repair by anyone else may cancel the warranty.',
+					'Is it better to buy from a UPS shop or an installation company?' => 'For one small UPS with a plug, a shop is enough. For a battery bank, an online UPS or a whole office, choose a company that also measures the load, sizes the cables and breakers, fits a separate backup circuit and tests the backup time. Then one company is responsible for the result.',
+					'What should I send to get a UPS quotation?' => 'Send a list of what must stay on, the hours of backup you need, your city, and photos of the electrical board and the place for the batteries. For a repair, add the brand, model and a photo of the display. Send them <a href="https://wa.me/923395151055">on WhatsApp</a>.',
+				),
+			),
+		),
+	),
 	);
 }

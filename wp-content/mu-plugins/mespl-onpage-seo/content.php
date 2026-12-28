@@ -184,6 +184,10 @@ function mespl_seo_titles() {
 			'old' => 'Engineering & Solar Company in Peshawar | MESPL',
 			'new' => 'Solar Company in Peshawar: Hybrid Solar & Backup | MESPL',
 		),
+		'ups-sales-services'        => array(
+			'old' => 'UPS Price in Pakistan: Sales & Installation | MESPL',
+			'new' => 'UPS Sales, Installation & Repair in Pakistan | MESPL',
+		),
 		'what-are-mep-services'     => array(
 			'old' => 'What Are MEP Services? Guide for Pakistan Buildings | MESPL',
 			'new' => 'MEP Meaning & Full Form: What Are MEP Services? | MESPL',
