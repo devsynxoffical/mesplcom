@@ -64,6 +64,10 @@ function mespl_seo_net_billing() {
 		'so MESPL checks them first.'    => 'so MESPL confirms them before you apply. New connections have been on net billing since February 2026.',
 		'On-grid systems with IESCO net metering offset the AC’s units,' => 'On-grid systems power the AC directly during the day,',
 
+		// Solar system size calculator.
+		'With net metering, covering most of your daytime and yearly units is common.' => 'Under net billing, exported units earn much less than the units you buy cost, so size the system mainly for your daytime use.',
+		'Owners applying for net metering' => 'Owners applying for net billing',
+
 		// Other solar pages and guides.
 		'Can a commercial solar system use net metering?' => 'Can a commercial solar system use net billing?',
 		'Net metering where suitable'   => 'Net billing where suitable',
