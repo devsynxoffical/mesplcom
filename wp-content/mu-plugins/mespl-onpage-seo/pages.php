@@ -238,5 +238,57 @@ function mespl_seo_pages() {
 			),
 		),
 	),
+	'hvac-system-types' => array(
+		'text'     => array(
+			'HVAC means heating, ventilation and air conditioning. Compare split, ducted, packaged, VRF and chilled water systems and see which suits your building.' => 'An HVAC system heats, cools and brings fresh air into a building. See the 5 types, the main units and which one suits offices, hospitals, hotels and factories.',
+			'HVAC means heating, ventilation and air conditioning: the systems that control temperature, fresh air and air quality in a building.' => 'An HVAC system is the equipment that heats, cools and brings fresh air into a building. HVAC stands for heating, ventilation and air conditioning.',
+			'Last updated: 16 December 2026' => 'Last updated: 28 December 2026',
+			'2026-12-16T05:49:23+00:00'      => '2026-12-28T10:00:00+00:00',
+		),
+		'sections' => array(
+			'Which HVAC System Suits Offices?' => array(
+				'heading' => 'What Are The Main Units In An HVAC System?',
+				'intro'   => 'Every HVAC system makes cooling or heating, moves the air, and controls both. These are the units you will see named in a design or a quotation.',
+				'table'   => array(
+					array( 'HVAC unit', 'What it does', 'Where it sits' ),
+					array( 'Outdoor (condensing) unit', 'Releases the heat taken from the rooms', 'Roof, balcony or open ground' ),
+					array( 'Indoor unit', 'Cools or heats the air in a room', 'Wall, ceiling or above a false ceiling' ),
+					array( '<a href="/chillers-air-handling-units/">Chiller</a>', 'Makes chilled water for a large building', 'Plant room, roof or yard' ),
+					array( '<a href="/what-is-an-air-handling-unit/">Air handling unit (AHU)</a>', 'Filters, cools and supplies air to large areas', 'Plant room or roof' ),
+					array( 'Fan coil unit (FCU)', 'Cools one room with chilled water', 'Above the ceiling or on the wall' ),
+					array( '<a href="/ac-ducting-ventilation/">Ducts and grilles</a>', 'Carry air to the rooms and back', 'Above the false ceiling and in shafts' ),
+					array( 'Fresh air and exhaust fans', 'Bring in outside air and remove stale air', 'Roof, outside walls, toilets and kitchens' ),
+					array( 'Thermostat and controls', 'Hold the set temperature and running times', 'In the room or a control panel' ),
+				),
+			),
+			'VRF Or Chilled Water: Which Suits A Large Building?' => array(
+				'heading' => 'Which HVAC System Suits Your Type Of Building?',
+				'intro'   => 'This is the usual starting point for each building. The cooling load, the budget and the space for equipment decide the final choice.',
+				'table'   => array(
+					array( 'Building', 'Usual choice', 'Do not forget' ),
+					array( 'House or flat', 'Inverter split ACs, or VRF for a large house', 'Space for the outdoor units' ),
+					array( 'Small office or clinic', 'Split or ducted split units', 'Fresh air supply' ),
+					array( 'Multi-floor office or plaza', 'VRF system', 'Separate control for each tenant' ),
+					array( 'Hotel', 'VRF, or chilled water for a large hotel', 'Quiet units and bathroom exhaust' ),
+					array( 'Hospital', 'Chilled water with air handling units', 'Filtration, room pressure and standby units' ),
+					array( 'Mall or university', 'Chilled water system', 'Plant room, pumps and shafts' ),
+					array( 'Restaurant or marriage hall', 'Packaged or ducted units', 'Kitchen exhaust and extra load from crowds' ),
+					array( 'Factory', 'Ventilation, with cooling only where needed', 'Heat and fumes from machines' ),
+				),
+			),
+			'Frequently asked questions' => array(
+				'heading' => 'HVAC Systems: What Building Owners Ask',
+				'intro'   => 'Short answers to read before you speak to a contractor.',
+				'faqs'    => array(
+					'What is the difference between HVAC and AC?' => 'AC only cools the air and removes some moisture. HVAC covers cooling, heating and ventilation together, including fresh air, exhaust and filtration. A split AC in a bedroom is air conditioning. A hospital system that cools, filters and brings in fresh air is a full HVAC system.',
+					'What is a centralized HVAC system for a large facility?' => 'It is a system where the main equipment sits in one place and serves the whole building. In a chilled water system, chillers cool water, pumps send it round, and air handling units and fan coil units cool the rooms. It suits hospitals, malls and campuses, and it needs a plant room and trained operators.',
+					'What is an HVAC room?' => 'It is the plant room that holds equipment such as chillers, pumps, air handling units and control panels. It needs enough space around each machine for service, ventilation, drainage, power and noise control. Plan it with the architect early, because adding one to a finished building is difficult.',
+					'Can an HVAC system heat a building in winter?' => 'Yes, if it is designed for it. Heat pump split units and heat pump VRF systems can both cool and heat. A chilled water system needs a separate source of hot water, such as a boiler or a heat pump chiller. This matters most in colder places such as <a href="/locations/abbottabad/">Abbottabad</a> and <a href="/locations/gilgit/">Gilgit</a>.',
+					'What is the difference between commercial and industrial HVAC?' => 'Commercial HVAC keeps people comfortable in offices, shops, hotels and hospitals. Industrial HVAC also protects a process or product, so it deals with machine heat, dust, fumes and sometimes strict temperature or humidity. Industrial systems often rely on large fans and ducting, with cooling only in selected areas.',
+					'What should I send to get an HVAC design or quotation?' => 'Send the floor plans, the city, the use of each area, the number of people, the working hours and any equipment that gives off heat. For an existing building, add photos of the ceiling space, the roof and the electrical panel. Send them <a href="https://wa.me/923395151055">on WhatsApp</a>, or read about our <a href="/hvac-solutions/">HVAC services</a>.',
+				),
+			),
+		),
+	),
 	);
 }

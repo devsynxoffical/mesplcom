@@ -240,10 +240,17 @@ function mespl_seo_page_content( $html, $context ) {
 	$css  = '<style>.mespl-extra{max-width:1140px;margin:0 auto;padding:50px 15px}.mespl-extra h2{margin:0 0 18px}.mespl-extra h3{font-size:20px;line-height:1.35;margin:0 0 10px}.mespl-extra p{margin:0}'
 		. '.mespl-extra a{color:#c2410c;text-decoration:underline}.mespl-extra-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:30px 40px;margin-top:28px}'
 		. '.mespl-extra-table{overflow-x:auto;margin-top:24px}.mespl-extra table{width:100%;min-width:560px;border-collapse:collapse;background:#fff;box-shadow:0 6px 24px rgba(0,0,0,.06)}'
-		. '.mespl-extra th{background:#256670;color:#fff;padding:12px 14px;text-align:left;font-weight:600}.mespl-extra td{padding:12px 14px;border-bottom:1px solid #e5e5e5}</style>';
+		. '.mespl-extra th{background:#256670;color:#fff;padding:12px 14px;text-align:left;font-weight:600}.mespl-extra td{padding:12px 14px;border-bottom:1px solid #e5e5e5}'
+		. '.mespl-extra-post{max-width:none;padding:10px 0 30px}.mespl-extra-post h2{font-weight:600}.mespl-extra-post th{font-family:"Open Sans",sans-serif}</style>';
 	foreach ( $page['sections'] as $before => $section ) {
 		$at    = strpos( $html, '>' . $before . '</h2>' );
 		$start = false === $at ? false : strrpos( substr( $html, 0, $at ), '<section class="elementor-section elementor-top-section' );
+		$class = 'mespl-extra';
+		if ( false !== $at && false === $start ) {
+			// Blog posts have no Elementor sections: go right before the heading, inside the article.
+			$start = strrpos( substr( $html, 0, $at ), '<h2' );
+			$class = 'mespl-extra mespl-extra-post';
+		}
 		if ( false === $start ) {
 			continue;
 		}
@@ -267,7 +274,7 @@ function mespl_seo_page_content( $html, $context ) {
 			}
 			$body = '<div class="mespl-extra-grid">' . $body . '</div>';
 		}
-		$html = substr( $html, 0, $start ) . $css . '<section class="mespl-extra"><h2>' . $section['heading'] . '</h2><p>' . $section['intro'] . '</p>' . $body . '</section>' . substr( $html, $start );
+		$html = substr( $html, 0, $start ) . $css . '<section class="' . $class . '"><h2>' . $section['heading'] . '</h2><p>' . $section['intro'] . '</p>' . $body . '</section>' . substr( $html, $start );
 		$css  = '';
 		if ( ! empty( $section['faqs'] ) ) {
 			$html = preg_replace_callback(

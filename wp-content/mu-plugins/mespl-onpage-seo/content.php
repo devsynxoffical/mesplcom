@@ -188,6 +188,10 @@ function mespl_seo_titles() {
 			'old' => 'UPS Price in Pakistan: Sales & Installation | MESPL',
 			'new' => 'UPS Sales, Installation & Repair in Pakistan | MESPL',
 		),
+		'hvac-system-types'         => array(
+			'old' => 'What Is HVAC? 5 HVAC System Types Compared | MESPL',
+			'new' => 'What Is an HVAC System? 5 Types & Units Compared | MESPL',
+		),
 		'what-are-mep-services'     => array(
 			'old' => 'What Are MEP Services? Guide for Pakistan Buildings | MESPL',
 			'new' => 'MEP Meaning & Full Form: What Are MEP Services? | MESPL',
