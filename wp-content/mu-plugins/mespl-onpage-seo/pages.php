@@ -80,5 +80,46 @@ function mespl_seo_pages() {
 			),
 		),
 	),
+	'rawalpindi' => array(
+		'text'     => array(
+			'Engineering And Solar Company In Rawalpindi' => 'Solar Company In Rawalpindi: Solar, MEP And HVAC',
+			'MESPL is an EPCC company in Rawalpindi: solar PV, MEP, HVAC, electrical, civil construction, UPS, generators, fire and security systems.' => 'Solar company in Rawalpindi for homes, shops and plazas: on-grid and hybrid systems, free site survey, IESCO application help and maintenance. Call MESPL.',
+			'MESPL (Murawat Engineering Services) is an EPCC company providing comprehensive engineering, construction and technical services in Rawalpindi, Pakistan. Our services include solar PV systems and renewable energy, MEP engineering, HVAC systems, electrical installations, civil construction and renovation, UPS and diesel generators, fire alarm and firefighting systems, CCTV surveillance, access control, electric fencing, telecom infrastructure and facility management. We deliver integrated engineering solutions encompassing design, procurement, installation, testing, commissioning and operation &amp; maintenance (O&amp;M) for residential, commercial and industrial clients. Our technical teams are deployed in Rawalpindi for site surveys, execution and maintenance.' => 'MESPL (Murawat Engineering Services) is a solar and engineering company working in Rawalpindi, with its head office close by in PWD Society, Islamabad. It designs and installs on-grid and hybrid solar systems for homes, shops, plazas and schools, from a free site survey to the IESCO application and maintenance. The same company also handles MEP, HVAC, electrical, civil, UPS, generator, fire and security work.',
+			'We install solar systems, UPS, generators and electrical work for homes, shops, offices and factories across Rawalpindi.</p>' => 'We install solar systems, UPS, generators and electrical work for homes, shops, offices and factories across Rawalpindi.</p><p><em>Last updated: 28 December 2026</em></p>',
+			'Our Services In Rawalpindi' => 'Which Services Does MESPL Provide In Rawalpindi?',
+			'Choosing a system for a Rawalpindi home' => 'What Size Solar System Does A Rawalpindi Home Need?',
+			'Most 5 to 10 marla homes in Rawalpindi choose a 5kW to 8kW system, and 1 kanal homes usually choose 10kW to 12kW, depending on how many ACs run during the day.' => 'A 5 marla home in Rawalpindi usually needs 3kW to 5kW, a 10 marla home 6kW to 8kW and a 1 kanal home 10kW to 12kW, depending on how many ACs run during the day.',
+			'Net billing (formerly net metering) with IESCO in Rawalpindi' => 'How Does Net Billing With IESCO Work In Rawalpindi?',
+			'Areas we cover in Rawalpindi' => 'Which Areas Of Rawalpindi Do We Cover?',
+		),
+		'sections' => array(
+			'How Does Net Billing With IESCO Work In Rawalpindi?' => array(
+				'heading' => 'Which Solar System Suits Your Rawalpindi Property?',
+				'intro'   => 'Most homes choose on-grid solar where the supply is steady, and hybrid solar where outages are frequent. Panel numbers below are for panels of about 585 W, and a site survey confirms the final size.',
+				'table'   => array(
+					array( 'Property', 'Typical system', 'Check first' ),
+					array( '5 marla house', '3kW to 5kW, about 6 to 9 panels', 'Shade from taller houses next door' ),
+					array( '10 marla house', '6kW to 8kW, about 11 to 14 panels', 'How many ACs run in the day' ),
+					array( '1 kanal house', '10kW to 12kW, about 18 to 21 panels', 'Sanctioned load on the IESCO bill' ),
+					array( 'Upper or rented portion', 'Small hybrid system or a UPS', 'Roof rights and whose name the meter is in' ),
+					array( 'Shop in a market', 'On-grid solar sized to shop hours', 'Permission to use a shared roof' ),
+					array( 'Plaza or office', 'Three-phase on-grid solar that works with the generator', 'Roof strength and space around AC units' ),
+					array( 'School or clinic', 'On-grid solar, with battery backup for the loads that matter', 'Which rooms must stay on in an outage' ),
+				),
+			),
+			'Frequently asked questions' => array(
+				'heading' => 'Solar In Rawalpindi: What Homeowners Ask',
+				'intro'   => 'Short answers to read before you compare quotations.',
+				'faqs'    => array(
+					'Which solar company in Rawalpindi should I choose?' => 'Choose one that visits your roof before it quotes and puts every item in writing. Ask who does the installation, which panel and inverter models are included, how the system is earthed, who files the IESCO application and who comes when something fails. See our checks for <a href="/how-to-choose-solar-company-pakistan/">choosing a solar company</a>.',
+					'How much roof space does a solar system need?' => 'Plan for roughly 70 to 100 square feet of shade-free roof per kW, so a 5kW system needs about 350 to 500 square feet. Water tanks, stair rooms and parapet walls reduce the usable area. A raised structure can help keep the roof usable. Try the <a href="/solar-system-size-calculator/">solar system size calculator</a>.',
+					'Do I need permission from my housing society or cantonment board?' => 'It depends on where you live. Housing societies and cantonment areas can have their own building rules, especially for raised structures. Ask your society or board office before you order, and get the answer in writing. This is separate from the IESCO application.',
+					'Can solar panels handle Rawalpindi storms?' => 'Yes, when the structure is designed and fixed for wind. Strong winds before and during the monsoon lift panels from below, so the frame, base plates and bolts matter as much as the panels. Ask how the structure is anchored, how bolt holes are sealed and how the frame is earthed.',
+					'Will solar run my AC in Rawalpindi?' => 'Yes, if the system is sized for it. A 1.5 ton inverter AC typically uses 1 to 1.8 kW while running, so daytime cooling is a good match for solar. At night the AC runs on the grid or on a battery large enough for it. Compare <a href="/on-grid-vs-hybrid-solar-system-pakistan/">on-grid and hybrid solar</a>.',
+					'How much less does solar produce in winter and monsoon?' => 'Output falls on cloudy monsoon days and in the short days of winter, and the drop changes from day to day. A fair quotation therefore uses the average for the whole year, not the best summer day. Ask the installer to show the expected units for each month.',
+				),
+			),
+		),
+	),
 	);
 }
