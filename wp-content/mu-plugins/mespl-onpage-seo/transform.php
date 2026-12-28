@@ -10,7 +10,7 @@ function mespl_seo_transform( $html, array $context ) {
 	}
 	try {
 		$fixed = $html;
-		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_page_title', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links', 'mespl_seo_hide_testimonial', 'mespl_seo_city_section', 'mespl_seo_net_billing_text', 'mespl_seo_waterproofing_page' ) as $step ) {
+		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_page_title', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links', 'mespl_seo_hide_testimonial', 'mespl_seo_city_section', 'mespl_seo_net_billing_text', 'mespl_seo_page_content' ) as $step ) {
 			$fixed = $step( $fixed, $context );
 			if ( ! is_string( $fixed ) || '' === $fixed ) {
 				return $html;
@@ -185,7 +185,7 @@ function mespl_seo_city_section( $html, $context ) {
 	if ( empty( $all[ $context['slug'] ] ) || false !== strpos( $html, 'mespl-city-guide' ) ) {
 		return $html;
 	}
-	$areas = strpos( $html, '>Areas we cover in ' );
+	$areas = preg_match( '~>(?:Areas we cover in |Which Areas Of )~', $html, $found, PREG_OFFSET_CAPTURE ) ? $found[0][1] : false;
 	$start = false === $areas ? false : strrpos( substr( $html, 0, $areas ), '<section class="elementor-section elementor-top-section' );
 	if ( false === $start ) {
 		return $html;
@@ -226,15 +226,16 @@ function mespl_seo_net_billing_text( $html ) {
 	return preg_replace( '~>Net metering with ([^<]+)</h2>~', '>Net billing (formerly net metering) with $1</h2>', $html );
 }
 
-/** Adds the new content to the waterproofing service page, and clearer link text to it from the related guides. */
-function mespl_seo_waterproofing_page( $html, $context ) {
+/** Adds new content to single pages, and clearer link text to the waterproofing page from its related guides. */
+function mespl_seo_page_content( $html, $context ) {
 	if ( in_array( $context['slug'], array( 'roof-waterproofing-methods-cost', 'basement-waterproofing-leaks-fixes' ), true ) ) {
 		return preg_replace( '~(<a\b[^>]*href="[^"]*/waterproofing-services/"[^>]*>)Waterproofing services</a>~', '$1Roof waterproofing services</a>', $html );
 	}
-	if ( 'waterproofing-services' !== $context['slug'] || false !== strpos( $html, 'mespl-extra' ) ) {
+	$all = mespl_seo_pages();
+	if ( empty( $all[ $context['slug'] ] ) || false !== strpos( $html, 'mespl-extra' ) ) {
 		return $html;
 	}
-	$page = mespl_seo_waterproofing();
+	$page = $all[ $context['slug'] ];
 	$html = str_replace( array_keys( $page['text'] ), array_values( $page['text'] ), $html );
 	$css  = '<style>.mespl-extra{max-width:1140px;margin:0 auto;padding:50px 15px}.mespl-extra h2{margin:0 0 18px}.mespl-extra h3{font-size:20px;line-height:1.35;margin:0 0 10px}.mespl-extra p{margin:0}'
 		. '.mespl-extra a{color:#c2410c;text-decoration:underline}.mespl-extra-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:30px 40px;margin-top:28px}'
@@ -269,7 +270,14 @@ function mespl_seo_waterproofing_page( $html, $context ) {
 		$html = substr( $html, 0, $start ) . $css . '<section class="mespl-extra"><h2>' . $section['heading'] . '</h2><p>' . $section['intro'] . '</p>' . $body . '</section>' . substr( $html, $start );
 		$css  = '';
 		if ( ! empty( $section['faqs'] ) ) {
-			$html = str_replace( '"@type":"FAQPage","mainEntity":[', '"@type":"FAQPage","mainEntity":[' . $schema, $html );
+			$html = preg_replace_callback(
+				'~"@type":\s*"FAQPage",\s*"mainEntity":\s*\[~',
+				function ( $m ) use ( $schema ) {
+					return $m[0] . $schema;
+				},
+				$html,
+				1
+			);
 		}
 	}
 	return $html;
