@@ -10,7 +10,7 @@ function mespl_seo_transform( $html, array $context ) {
 	}
 	try {
 		$fixed = $html;
-		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_page_title', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links', 'mespl_seo_hide_testimonial', 'mespl_seo_city_section', 'mespl_seo_net_billing_text' ) as $step ) {
+		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_page_title', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links', 'mespl_seo_hide_testimonial', 'mespl_seo_city_section', 'mespl_seo_net_billing_text', 'mespl_seo_waterproofing_page' ) as $step ) {
 			$fixed = $step( $fixed, $context );
 			if ( ! is_string( $fixed ) || '' === $fixed ) {
 				return $html;
@@ -224,6 +224,55 @@ function mespl_seo_net_billing_text( $html ) {
 	$html = strtr( $html, $map );
 	$html = preg_replace( '~(<t[dh]\b[^>]*>\s*(?:<strong>)?)Net metering((?:</strong>)?\s*</t[dh]>)~', '$1Grid export (net billing)$2', $html );
 	return preg_replace( '~>Net metering with ([^<]+)</h2>~', '>Net billing (formerly net metering) with $1</h2>', $html );
+}
+
+/** Adds the new content to the waterproofing service page, and clearer link text to it from the related guides. */
+function mespl_seo_waterproofing_page( $html, $context ) {
+	if ( in_array( $context['slug'], array( 'roof-waterproofing-methods-cost', 'basement-waterproofing-leaks-fixes' ), true ) ) {
+		return preg_replace( '~(<a\b[^>]*href="[^"]*/waterproofing-services/"[^>]*>)Waterproofing services</a>~', '$1Roof waterproofing services</a>', $html );
+	}
+	if ( 'waterproofing-services' !== $context['slug'] || false !== strpos( $html, 'mespl-extra' ) ) {
+		return $html;
+	}
+	$page = mespl_seo_waterproofing();
+	$html = str_replace( array_keys( $page['text'] ), array_values( $page['text'] ), $html );
+	$css  = '<style>.mespl-extra{max-width:1140px;margin:0 auto;padding:50px 15px}.mespl-extra h2{margin:0 0 18px}.mespl-extra h3{font-size:20px;line-height:1.35;margin:0 0 10px}.mespl-extra p{margin:0}'
+		. '.mespl-extra a{color:#c2410c;text-decoration:underline}.mespl-extra-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:30px 40px;margin-top:28px}'
+		. '.mespl-extra-table{overflow-x:auto;margin-top:24px}.mespl-extra table{width:100%;min-width:560px;border-collapse:collapse;background:#fff;box-shadow:0 6px 24px rgba(0,0,0,.06)}'
+		. '.mespl-extra th{background:#256670;color:#fff;padding:12px 14px;text-align:left;font-weight:600}.mespl-extra td{padding:12px 14px;border-bottom:1px solid #e5e5e5}</style>';
+	foreach ( $page['sections'] as $before => $section ) {
+		$at    = strpos( $html, '>' . $before . '</h2>' );
+		$start = false === $at ? false : strrpos( substr( $html, 0, $at ), '<section class="elementor-section elementor-top-section' );
+		if ( false === $start ) {
+			continue;
+		}
+		$body = '';
+		if ( ! empty( $section['table'] ) ) {
+			foreach ( $section['table'] as $i => $row ) {
+				$cell  = 0 === $i ? 'th' : 'td';
+				$body .= '<tr><' . $cell . '>' . implode( '</' . $cell . '><' . $cell . '>', $row ) . '</' . $cell . '></tr>';
+			}
+			$body = '<div class="mespl-extra-table"><table>' . $body . '</table></div>';
+		}
+		if ( ! empty( $section['faqs'] ) ) {
+			$schema = '';
+			foreach ( $section['faqs'] as $question => $answer ) {
+				$body   .= '<div><h3>' . $question . '</h3><p>' . $answer . '</p></div>';
+				$schema .= json_encode( array(
+					'@type'          => 'Question',
+					'name'           => $question,
+					'acceptedAnswer' => array( '@type' => 'Answer', 'text' => strip_tags( $answer ) ),
+				) ) . ',';
+			}
+			$body = '<div class="mespl-extra-grid">' . $body . '</div>';
+		}
+		$html = substr( $html, 0, $start ) . $css . '<section class="mespl-extra"><h2>' . $section['heading'] . '</h2><p>' . $section['intro'] . '</p>' . $body . '</section>' . substr( $html, $start );
+		$css  = '';
+		if ( ! empty( $section['faqs'] ) ) {
+			$html = str_replace( '"@type":"FAQPage","mainEntity":[', '"@type":"FAQPage","mainEntity":[' . $schema, $html );
+		}
+	}
+	return $html;
 }
 
 function mespl_seo_add_to_head( $html, $tags ) {

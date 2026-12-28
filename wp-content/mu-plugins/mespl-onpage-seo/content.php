@@ -180,6 +180,10 @@ function mespl_seo_titles() {
 			'old' => 'Fire Hydrant System: Parts, Design & Cost Factors | MESPL',
 			'new' => 'What Is a Fire Hydrant System? Parts, Design & Cost | MESPL',
 		),
+		'waterproofing-services'    => array(
+			'old' => 'Roof & Basement Waterproofing Services in Pakistan | MESPL',
+			'new' => 'Roof Waterproofing Services in Pakistan | MESPL',
+		),
 		'what-is-epcc'              => array(
 			'old' => 'What Is EPCC? EPCC vs EPC vs Turnkey Explained | MESPL',
 			'new' => 'EPCC Full Form & Meaning: EPCC vs EPC Explained | MESPL',
