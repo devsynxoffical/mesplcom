@@ -192,6 +192,10 @@ function mespl_seo_titles() {
 			'old' => 'What Is HVAC? 5 HVAC System Types Compared | MESPL',
 			'new' => 'What Is an HVAC System? 5 Types & Units Compared | MESPL',
 		),
+		'plumbing-services'         => array(
+			'old' => 'Plumbing Services in Islamabad & Pakistan | MESPL',
+			'new' => 'Plumbing Services in Islamabad: Pumps & Drainage | MESPL',
+		),
 		'what-are-mep-services'     => array(
 			'old' => 'What Are MEP Services? Guide for Pakistan Buildings | MESPL',
 			'new' => 'MEP Meaning & Full Form: What Are MEP Services? | MESPL',

@@ -28,7 +28,7 @@ WordPress site for MESPL (Islamabad). Code is deployed to the live server over F
 - Wording is in `wp-content/mu-plugins/mespl-onpage-seo/content.php`.
 - City page sections are in `wp-content/mu-plugins/mespl-onpage-seo/cities.php`.
 - Net metering corrections are in `wp-content/mu-plugins/mespl-onpage-seo/net-billing.php`; check NEPRA rules and the export rate there from time to time.
-- New content for single pages (waterproofing, Faisalabad, Rawalpindi, Sargodha, Peshawar, UPS, HVAC system types) is in `wp-content/mu-plugins/mespl-onpage-seo/pages.php`.
+- New content for single pages (waterproofing, Faisalabad, Rawalpindi, Sargodha, Peshawar, UPS, HVAC system types, plumbing) is in `wp-content/mu-plugins/mespl-onpage-seo/pages.php`.
 - The Poppins font on blog pages is loaded by `mespl_seo_blog_font()` in `wp-content/mu-plugins/mespl-onpage-seo/transform.php`.
 - After changing anything, raise `MESPL_SEO_VERSION` so the LiteSpeed cache is cleared once.
 - `/team-members/` and `/our-products/` redirect (302) until they have real content; see `mespl_seo_redirects()` in `content.php`.

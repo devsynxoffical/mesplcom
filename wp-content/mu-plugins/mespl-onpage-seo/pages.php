@@ -290,5 +290,40 @@ function mespl_seo_pages() {
 			),
 		),
 	),
+	'plumbing-services' => array(
+		'text'     => array(
+			'Plumbing services for buildings in Islamabad and across Pakistan: water supply, drainage, booster pumps, tanks and hot water, pressure tested.' => 'Plumbing services in Islamabad and across Pakistan: water supply, drainage and sewerage, pumps for low water pressure, tanks, hot water and leak repair.',
+			'Plumbing services cover the water supply, drainage, pumps, tanks and hot water systems that a building needs every day. MESPL designs, installs, tests and maintains plumbing for offices, plazas, hospitals, schools, factories and residential buildings in Islamabad and across Pakistan, planned together with HVAC, electrical and fire fighting as part of the MEP works.' => 'MESPL (Murawat Engineering Services) provides plumbing services in Islamabad and across Pakistan. It designs, installs, tests and repairs water supply, drainage, sewerage, pumps, tanks and hot water systems for houses, apartments, offices, plazas, hospitals, schools and factories. The work is planned together with HVAC, electrical and fire fighting, so pipes do not clash with other services.',
+			'Last updated: 15 December 2026' => 'Last updated: 28 December 2026',
+			'"serviceType": "Plumbing and water systems"' => '"serviceType": ["Plumbing installation", "Drainage and sewerage", "Water pumps and booster systems", "Water tanks", "Hot water systems", "Leak detection and repair"]',
+		),
+		'sections' => array(
+			'MEP Plumbing Contractor Or Separate Plumber?' => array(
+				'heading' => 'What Is Causing Your Plumbing Problem?',
+				'intro'   => 'Find what you see in the first column. The same sign can have more than one cause, so confirm it on site before you replace anything.',
+				'table'   => array(
+					array( 'What you see', 'Likely cause', 'What to do first' ),
+					array( 'Weak water on the upper floors', 'Roof tank is too low, or pipes are narrow or blocked', 'Measure the pressure, then look at a <a href="/water-booster-pump-systems/">booster pump</a>' ),
+					array( 'Weak water at one tap only', 'Blocked tap filter or a half closed valve', 'Clean the filter and open the valve fully' ),
+					array( 'Pump starts and stops again and again', 'A leak, or a fault in the pressure tank or switch', 'Close all taps and see if the pump still starts' ),
+					array( 'Tank empties when nobody uses water', 'Leaking flush tank or a hidden pipe leak', 'Check each flush, then test the lines' ),
+					array( 'Slow drains or a bad smell', 'Blockage, dry floor trap, or poor slope or vent', 'Pour water into unused floor drains, then clear the line' ),
+					array( 'Damp patch on a wall or ceiling', 'Pipe leak, or failed waterproofing', 'Pressure test the pipes before breaking tiles' ),
+				),
+			),
+			'Plumbing Services: Common Questions' => array(
+				'heading' => 'Plumbing Questions From Homes And Building Owners',
+				'intro'   => 'Short answers to read before you call a plumber or a contractor.',
+				'faqs'    => array(
+					'Should I call a plumber or a plumbing company?' => 'For one tap, a flush or a small blockage, a local plumber is usually enough. Call a company when the job needs design, pumps, tanks, new drainage or work on several floors. To check whether MESPL can take your job, send photos and your location <a href="https://wa.me/923395151055">on WhatsApp</a>.',
+					'Why is the water pressure low on my top floor?' => 'Water from a roof tank gets its pressure from height. The top floor is closest to the tank, so it gets the least. Narrow pipes, too many bends and half closed valves make it worse. The usual fixes are a pressure booster pump, a higher tank or larger pipes, chosen after a pressure check.',
+					'What does plumbing for a new house or building include?' => 'It includes the underground and roof tanks, the pump, hot and cold water pipes, drainage and vent pipes, rainwater pipes, the sewer connection and the fixtures. Pipes inside walls and floors must be pressure tested before plaster and tiles cover them. Ask for drawings that show where the pipes run.',
+					'Which pipes are used for water and drainage?' => 'PPR pipe is widely used in Pakistan for hot and cold water, with joints welded by heat. uPVC pipe is common for drainage, sewerage and rainwater. The pressure rating and wall thickness matter as much as the brand, so have the pipe class written in the quotation.',
+					'How is a hidden water leak found?' => 'First close every tap and watch the water meter or the tank level. Then each line is closed off and pressure tested, which shows whether the hot, cold or drainage side is leaking. Damp readings on the wall narrow down the place, so fewer tiles are broken. If the pipes hold pressure, check the <a href="/waterproofing-services/">waterproofing</a>.',
+					'What if there is no sewer line near my building?' => 'A septic tank is the usual answer. It holds the solids and lets the liquid pass to a soakage pit or another approved outlet. Its size depends on the number of people. Keep it well away from any water bore and underground water tank, and leave access for emptying. Check the rules of your housing society first.',
+				),
+			),
+		),
+	),
 	);
 }
