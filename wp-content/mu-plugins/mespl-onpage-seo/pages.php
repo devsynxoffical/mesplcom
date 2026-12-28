@@ -181,8 +181,8 @@ function mespl_seo_pages() {
 				'table'   => array(
 					array( 'What stays on', 'Battery needed', 'Outage', 'Load' ),
 					array( 'Home: fans, lights and internet', 'About 1.5 kWh', '4 hours', 'About 300 W' ),
-					array( 'Home: the same, plus a fridge', 'About 2.5 kWh', '4 hours', 'About 500 W' ),
-					array( 'Home: the same, plus a fridge', 'About 5 kWh', '8 hours', 'About 500 W' ),
+					array( 'Home: the same, plus a fridge, for 4 hours', 'About 2.5 kWh', '4 hours', 'About 500 W' ),
+					array( 'Home: the same, plus a fridge, for 8 hours', 'About 5 kWh', '8 hours', 'About 500 W' ),
 					array( 'Home: the same, plus one inverter AC', 'About 6.5 kWh', '3 hours', 'About 1,700 W' ),
 					array( 'Shop: lights, fans and a computer', 'About 3 kWh', '6 hours', 'About 400 W' ),
 					array( 'Small office: computers, lights and fans', 'About 7.5 kWh', '6 hours', 'About 1,000 W' ),
