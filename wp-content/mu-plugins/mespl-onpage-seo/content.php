@@ -161,3 +161,28 @@ function mespl_seo_articles() {
 		),
 	);
 }
+
+/**
+ * New search titles by page slug, chosen from Search Console queries (28 days to 24 Dec 2026).
+ * Applied only while the page still has the "old" title, so a later edit in WordPress wins.
+ */
+function mespl_seo_titles() {
+	return array(
+		'faisalabad'                => array(
+			'old' => 'Engineering & Solar Company in Faisalabad | MESPL',
+			'new' => 'Solar Company in Faisalabad: Solar, MEP & HVAC | MESPL',
+		),
+		'what-are-mep-services'     => array(
+			'old' => 'What Are MEP Services? Guide for Pakistan Buildings | MESPL',
+			'new' => 'MEP Meaning & Full Form: What Are MEP Services? | MESPL',
+		),
+		'fire-hydrant-system-guide' => array(
+			'old' => 'Fire Hydrant System: Parts, Design & Cost Factors | MESPL',
+			'new' => 'What Is a Fire Hydrant System? Parts, Design & Cost | MESPL',
+		),
+		'what-is-epcc'              => array(
+			'old' => 'What Is EPCC? EPCC vs EPC vs Turnkey Explained | MESPL',
+			'new' => 'EPCC Full Form & Meaning: EPCC vs EPC Explained | MESPL',
+		),
+	);
+}

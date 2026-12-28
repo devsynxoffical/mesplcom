@@ -10,7 +10,7 @@ function mespl_seo_transform( $html, array $context ) {
 	}
 	try {
 		$fixed = $html;
-		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links', 'mespl_seo_hide_testimonial', 'mespl_seo_city_section', 'mespl_seo_net_billing_text' ) as $step ) {
+		foreach ( array( 'mespl_seo_company_name', 'mespl_seo_topbar_links', 'mespl_seo_schema', 'mespl_seo_archive_h1', 'mespl_seo_category_meta', 'mespl_seo_page_title', 'mespl_seo_share_image', 'mespl_seo_answers', 'mespl_seo_related_links', 'mespl_seo_hide_testimonial', 'mespl_seo_city_section', 'mespl_seo_net_billing_text' ) as $step ) {
 			$fixed = $step( $fixed, $context );
 			if ( ! is_string( $fixed ) || '' === $fixed ) {
 				return $html;
@@ -95,6 +95,16 @@ function mespl_seo_category_meta( $html, $context ) {
 		$html = mespl_seo_add_to_head( $html, '<meta name="description" content="' . $text . '" /><meta property="og:description" content="' . $text . '" /><meta name="twitter:description" content="' . $text . '" />' );
 	}
 	return $html;
+}
+
+/** Replaces a page's search title in the title tag, share tags and schema. */
+function mespl_seo_page_title( $html, $context ) {
+	$all = function_exists( 'mespl_seo_titles' ) ? mespl_seo_titles() : array();
+	if ( empty( $all[ $context['slug'] ] ) ) {
+		return $html;
+	}
+	$title = $all[ $context['slug'] ];
+	return str_replace( htmlspecialchars( $title['old'], ENT_QUOTES ), htmlspecialchars( $title['new'], ENT_QUOTES ), $html );
 }
 
 /** Default picture for links shared on WhatsApp, Facebook etc., only when the page has none. */
