@@ -176,6 +176,10 @@ function mespl_seo_titles() {
 			'old' => 'Engineering & Solar Company in Rawalpindi | MESPL',
 			'new' => 'Solar Company in Rawalpindi: Solar, MEP & HVAC | MESPL',
 		),
+		'sargodha'                  => array(
+			'old' => 'Engineering & Solar Company in Sargodha | MESPL',
+			'new' => 'Solar Company in Sargodha: Tube Wells & Homes | MESPL',
+		),
 		'what-are-mep-services'     => array(
 			'old' => 'What Are MEP Services? Guide for Pakistan Buildings | MESPL',
 			'new' => 'MEP Meaning & Full Form: What Are MEP Services? | MESPL',
